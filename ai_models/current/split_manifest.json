@@ -1,0 +1,2282 @@
+{
+  "train": [
+    {
+      "sample_id": "S101",
+      "scenario_id": "SC101",
+      "family_id": "power_button",
+      "label": "power"
+    },
+    {
+      "sample_id": "S102",
+      "scenario_id": "SC102",
+      "family_id": "power_button",
+      "label": "power"
+    },
+    {
+      "sample_id": "S103",
+      "scenario_id": "SC103",
+      "family_id": "power_button",
+      "label": "power"
+    },
+    {
+      "sample_id": "S104",
+      "scenario_id": "SC104",
+      "family_id": "power_button",
+      "label": "power"
+    },
+    {
+      "sample_id": "S097",
+      "scenario_id": "SC097",
+      "family_id": "power_shutdown",
+      "label": "power"
+    },
+    {
+      "sample_id": "S098",
+      "scenario_id": "SC098",
+      "family_id": "power_shutdown",
+      "label": "power"
+    },
+    {
+      "sample_id": "S099",
+      "scenario_id": "SC099",
+      "family_id": "power_shutdown",
+      "label": "power"
+    },
+    {
+      "sample_id": "S100",
+      "scenario_id": "SC100",
+      "family_id": "power_shutdown",
+      "label": "power"
+    },
+    {
+      "sample_id": "S042",
+      "scenario_id": "SC042",
+      "family_id": "power_charging_port",
+      "label": "power"
+    },
+    {
+      "sample_id": "S093",
+      "scenario_id": "SC093",
+      "family_id": "power_charging_port",
+      "label": "power"
+    },
+    {
+      "sample_id": "S094",
+      "scenario_id": "SC094",
+      "family_id": "power_charging_port",
+      "label": "power"
+    },
+    {
+      "sample_id": "S095",
+      "scenario_id": "SC095",
+      "family_id": "power_charging_port",
+      "label": "power"
+    },
+    {
+      "sample_id": "S096",
+      "scenario_id": "SC096",
+      "family_id": "power_charging_port",
+      "label": "power"
+    },
+    {
+      "sample_id": "S109",
+      "scenario_id": "SC109",
+      "family_id": "power_ac_supply",
+      "label": "power"
+    },
+    {
+      "sample_id": "S110",
+      "scenario_id": "SC110",
+      "family_id": "power_ac_supply",
+      "label": "power"
+    },
+    {
+      "sample_id": "S111",
+      "scenario_id": "SC111",
+      "family_id": "power_ac_supply",
+      "label": "power"
+    },
+    {
+      "sample_id": "S112",
+      "scenario_id": "SC112",
+      "family_id": "power_ac_supply",
+      "label": "power"
+    },
+    {
+      "sample_id": "S041",
+      "scenario_id": "SC041",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S044",
+      "scenario_id": "SC044",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S089",
+      "scenario_id": "SC089",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S090",
+      "scenario_id": "SC090",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S091",
+      "scenario_id": "SC091",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S092",
+      "scenario_id": "SC092",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S113",
+      "scenario_id": "SC113",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S114",
+      "scenario_id": "SC114",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S115",
+      "scenario_id": "SC115",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S116",
+      "scenario_id": "SC116",
+      "family_id": "power_battery",
+      "label": "power"
+    },
+    {
+      "sample_id": "S105",
+      "scenario_id": "SC105",
+      "family_id": "power_sleep",
+      "label": "power"
+    },
+    {
+      "sample_id": "S106",
+      "scenario_id": "SC106",
+      "family_id": "power_sleep",
+      "label": "power"
+    },
+    {
+      "sample_id": "S107",
+      "scenario_id": "SC107",
+      "family_id": "power_sleep",
+      "label": "power"
+    },
+    {
+      "sample_id": "S108",
+      "scenario_id": "SC108",
+      "family_id": "power_sleep",
+      "label": "power"
+    },
+    {
+      "sample_id": "S009",
+      "scenario_id": "SC009",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S050",
+      "scenario_id": "SC050",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S129",
+      "scenario_id": "SC129",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S130",
+      "scenario_id": "SC130",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S131",
+      "scenario_id": "SC131",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S132",
+      "scenario_id": "SC132",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S157",
+      "scenario_id": "SC157",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S158",
+      "scenario_id": "SC158",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S159",
+      "scenario_id": "SC159",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S160",
+      "scenario_id": "SC160",
+      "family_id": "display_flicker",
+      "label": "display"
+    },
+    {
+      "sample_id": "S146",
+      "scenario_id": "SC146",
+      "family_id": "display_color",
+      "label": "display"
+    },
+    {
+      "sample_id": "S147",
+      "scenario_id": "SC147",
+      "family_id": "display_color",
+      "label": "display"
+    },
+    {
+      "sample_id": "S148",
+      "scenario_id": "SC148",
+      "family_id": "display_color",
+      "label": "display"
+    },
+    {
+      "sample_id": "S047",
+      "scenario_id": "SC047",
+      "family_id": "display_resolution",
+      "label": "display"
+    },
+    {
+      "sample_id": "S137",
+      "scenario_id": "SC137",
+      "family_id": "display_resolution",
+      "label": "display"
+    },
+    {
+      "sample_id": "S138",
+      "scenario_id": "SC138",
+      "family_id": "display_resolution",
+      "label": "display"
+    },
+    {
+      "sample_id": "S139",
+      "scenario_id": "SC139",
+      "family_id": "display_resolution",
+      "label": "display"
+    },
+    {
+      "sample_id": "S140",
+      "scenario_id": "SC140",
+      "family_id": "display_resolution",
+      "label": "display"
+    },
+    {
+      "sample_id": "S153",
+      "scenario_id": "SC153",
+      "family_id": "display_backlight",
+      "label": "display"
+    },
+    {
+      "sample_id": "S154",
+      "scenario_id": "SC154",
+      "family_id": "display_backlight",
+      "label": "display"
+    },
+    {
+      "sample_id": "S155",
+      "scenario_id": "SC155",
+      "family_id": "display_backlight",
+      "label": "display"
+    },
+    {
+      "sample_id": "S156",
+      "scenario_id": "SC156",
+      "family_id": "display_backlight",
+      "label": "display"
+    },
+    {
+      "sample_id": "S048",
+      "scenario_id": "SC048",
+      "family_id": "display_brightness",
+      "label": "display"
+    },
+    {
+      "sample_id": "S141",
+      "scenario_id": "SC141",
+      "family_id": "display_brightness",
+      "label": "display"
+    },
+    {
+      "sample_id": "S142",
+      "scenario_id": "SC142",
+      "family_id": "display_brightness",
+      "label": "display"
+    },
+    {
+      "sample_id": "S143",
+      "scenario_id": "SC143",
+      "family_id": "display_brightness",
+      "label": "display"
+    },
+    {
+      "sample_id": "S144",
+      "scenario_id": "SC144",
+      "family_id": "display_brightness",
+      "label": "display"
+    },
+    {
+      "sample_id": "S149",
+      "scenario_id": "SC149",
+      "family_id": "display_layout",
+      "label": "display"
+    },
+    {
+      "sample_id": "S150",
+      "scenario_id": "SC150",
+      "family_id": "display_layout",
+      "label": "display"
+    },
+    {
+      "sample_id": "S151",
+      "scenario_id": "SC151",
+      "family_id": "display_layout",
+      "label": "display"
+    },
+    {
+      "sample_id": "S152",
+      "scenario_id": "SC152",
+      "family_id": "display_layout",
+      "label": "display"
+    },
+    {
+      "sample_id": "S046",
+      "scenario_id": "SC046",
+      "family_id": "display_artifacts",
+      "label": "display"
+    },
+    {
+      "sample_id": "S133",
+      "scenario_id": "SC133",
+      "family_id": "display_artifacts",
+      "label": "display"
+    },
+    {
+      "sample_id": "S134",
+      "scenario_id": "SC134",
+      "family_id": "display_artifacts",
+      "label": "display"
+    },
+    {
+      "sample_id": "S135",
+      "scenario_id": "SC135",
+      "family_id": "display_artifacts",
+      "label": "display"
+    },
+    {
+      "sample_id": "S136",
+      "scenario_id": "SC136",
+      "family_id": "display_artifacts",
+      "label": "display"
+    },
+    {
+      "sample_id": "S055",
+      "scenario_id": "SC055",
+      "family_id": "stop_whea",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S189",
+      "scenario_id": "SC189",
+      "family_id": "stop_whea",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S190",
+      "scenario_id": "SC190",
+      "family_id": "stop_whea",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S191",
+      "scenario_id": "SC191",
+      "family_id": "stop_whea",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S192",
+      "scenario_id": "SC192",
+      "family_id": "stop_whea",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S052",
+      "scenario_id": "SC052",
+      "family_id": "stop_system_service",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S177",
+      "scenario_id": "SC177",
+      "family_id": "stop_system_service",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S178",
+      "scenario_id": "SC178",
+      "family_id": "stop_system_service",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S179",
+      "scenario_id": "SC179",
+      "family_id": "stop_system_service",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S180",
+      "scenario_id": "SC180",
+      "family_id": "stop_system_service",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S054",
+      "scenario_id": "SC054",
+      "family_id": "stop_video_tdr",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S185",
+      "scenario_id": "SC185",
+      "family_id": "stop_video_tdr",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S186",
+      "scenario_id": "SC186",
+      "family_id": "stop_video_tdr",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S187",
+      "scenario_id": "SC187",
+      "family_id": "stop_video_tdr",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S188",
+      "scenario_id": "SC188",
+      "family_id": "stop_video_tdr",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S012",
+      "scenario_id": "SC012",
+      "family_id": "stop_critical",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S165",
+      "scenario_id": "SC165",
+      "family_id": "stop_critical",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S166",
+      "scenario_id": "SC166",
+      "family_id": "stop_critical",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S167",
+      "scenario_id": "SC167",
+      "family_id": "stop_critical",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S168",
+      "scenario_id": "SC168",
+      "family_id": "stop_critical",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S053",
+      "scenario_id": "SC053",
+      "family_id": "stop_page_fault",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S181",
+      "scenario_id": "SC181",
+      "family_id": "stop_page_fault",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S182",
+      "scenario_id": "SC182",
+      "family_id": "stop_page_fault",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S183",
+      "scenario_id": "SC183",
+      "family_id": "stop_page_fault",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S184",
+      "scenario_id": "SC184",
+      "family_id": "stop_page_fault",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S013",
+      "scenario_id": "SC013",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S169",
+      "scenario_id": "SC169",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S170",
+      "scenario_id": "SC170",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S171",
+      "scenario_id": "SC171",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S172",
+      "scenario_id": "SC172",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S193",
+      "scenario_id": "SC193",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S194",
+      "scenario_id": "SC194",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S195",
+      "scenario_id": "SC195",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S196",
+      "scenario_id": "SC196",
+      "family_id": "stop_irql",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S237",
+      "scenario_id": "SC237",
+      "family_id": "boot_disk",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S238",
+      "scenario_id": "SC238",
+      "family_id": "boot_disk",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S239",
+      "scenario_id": "SC239",
+      "family_id": "boot_disk",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S018",
+      "scenario_id": "SC018",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S058",
+      "scenario_id": "SC058",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S209",
+      "scenario_id": "SC209",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S210",
+      "scenario_id": "SC210",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S211",
+      "scenario_id": "SC211",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S212",
+      "scenario_id": "SC212",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S222",
+      "scenario_id": "SC222",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S223",
+      "scenario_id": "SC223",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S224",
+      "scenario_id": "SC224",
+      "family_id": "boot_auto_repair",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S233",
+      "scenario_id": "SC233",
+      "family_id": "boot_login",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S234",
+      "scenario_id": "SC234",
+      "family_id": "boot_login",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S235",
+      "scenario_id": "SC235",
+      "family_id": "boot_login",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S236",
+      "scenario_id": "SC236",
+      "family_id": "boot_login",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S056",
+      "scenario_id": "SC056",
+      "family_id": "boot_bcd",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S213",
+      "scenario_id": "SC213",
+      "family_id": "boot_bcd",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S214",
+      "scenario_id": "SC214",
+      "family_id": "boot_bcd",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S215",
+      "scenario_id": "SC215",
+      "family_id": "boot_bcd",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S216",
+      "scenario_id": "SC216",
+      "family_id": "boot_bcd",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S225",
+      "scenario_id": "SC225",
+      "family_id": "boot_firmware",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S226",
+      "scenario_id": "SC226",
+      "family_id": "boot_firmware",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S227",
+      "scenario_id": "SC227",
+      "family_id": "boot_firmware",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S228",
+      "scenario_id": "SC228",
+      "family_id": "boot_firmware",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S060",
+      "scenario_id": "SC060",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S217",
+      "scenario_id": "SC217",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S218",
+      "scenario_id": "SC218",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S219",
+      "scenario_id": "SC219",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S220",
+      "scenario_id": "SC220",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S229",
+      "scenario_id": "SC229",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S230",
+      "scenario_id": "SC230",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S231",
+      "scenario_id": "SC231",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S232",
+      "scenario_id": "SC232",
+      "family_id": "boot_order",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S064",
+      "scenario_id": "SC064",
+      "family_id": "network_gateway",
+      "label": "network"
+    },
+    {
+      "sample_id": "S253",
+      "scenario_id": "SC253",
+      "family_id": "network_gateway",
+      "label": "network"
+    },
+    {
+      "sample_id": "S254",
+      "scenario_id": "SC254",
+      "family_id": "network_gateway",
+      "label": "network"
+    },
+    {
+      "sample_id": "S255",
+      "scenario_id": "SC255",
+      "family_id": "network_gateway",
+      "label": "network"
+    },
+    {
+      "sample_id": "S256",
+      "scenario_id": "SC256",
+      "family_id": "network_gateway",
+      "label": "network"
+    },
+    {
+      "sample_id": "S061",
+      "scenario_id": "SC061",
+      "family_id": "network_dns",
+      "label": "network"
+    },
+    {
+      "sample_id": "S241",
+      "scenario_id": "SC241",
+      "family_id": "network_dns",
+      "label": "network"
+    },
+    {
+      "sample_id": "S242",
+      "scenario_id": "SC242",
+      "family_id": "network_dns",
+      "label": "network"
+    },
+    {
+      "sample_id": "S243",
+      "scenario_id": "SC243",
+      "family_id": "network_dns",
+      "label": "network"
+    },
+    {
+      "sample_id": "S244",
+      "scenario_id": "SC244",
+      "family_id": "network_dns",
+      "label": "network"
+    },
+    {
+      "sample_id": "S063",
+      "scenario_id": "SC063",
+      "family_id": "network_ethernet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S249",
+      "scenario_id": "SC249",
+      "family_id": "network_ethernet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S250",
+      "scenario_id": "SC250",
+      "family_id": "network_ethernet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S251",
+      "scenario_id": "SC251",
+      "family_id": "network_ethernet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S252",
+      "scenario_id": "SC252",
+      "family_id": "network_ethernet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S062",
+      "scenario_id": "SC062",
+      "family_id": "network_dhcp",
+      "label": "network"
+    },
+    {
+      "sample_id": "S245",
+      "scenario_id": "SC245",
+      "family_id": "network_dhcp",
+      "label": "network"
+    },
+    {
+      "sample_id": "S246",
+      "scenario_id": "SC246",
+      "family_id": "network_dhcp",
+      "label": "network"
+    },
+    {
+      "sample_id": "S247",
+      "scenario_id": "SC247",
+      "family_id": "network_dhcp",
+      "label": "network"
+    },
+    {
+      "sample_id": "S248",
+      "scenario_id": "SC248",
+      "family_id": "network_dhcp",
+      "label": "network"
+    },
+    {
+      "sample_id": "S023",
+      "scenario_id": "SC023",
+      "family_id": "network_disconnect",
+      "label": "network"
+    },
+    {
+      "sample_id": "S269",
+      "scenario_id": "SC269",
+      "family_id": "network_disconnect",
+      "label": "network"
+    },
+    {
+      "sample_id": "S270",
+      "scenario_id": "SC270",
+      "family_id": "network_disconnect",
+      "label": "network"
+    },
+    {
+      "sample_id": "S271",
+      "scenario_id": "SC271",
+      "family_id": "network_disconnect",
+      "label": "network"
+    },
+    {
+      "sample_id": "S272",
+      "scenario_id": "SC272",
+      "family_id": "network_disconnect",
+      "label": "network"
+    },
+    {
+      "sample_id": "S022",
+      "scenario_id": "SC022",
+      "family_id": "network_no_internet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S025",
+      "scenario_id": "SC025",
+      "family_id": "network_no_internet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S265",
+      "scenario_id": "SC265",
+      "family_id": "network_no_internet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S266",
+      "scenario_id": "SC266",
+      "family_id": "network_no_internet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S267",
+      "scenario_id": "SC267",
+      "family_id": "network_no_internet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S268",
+      "scenario_id": "SC268",
+      "family_id": "network_no_internet",
+      "label": "network"
+    },
+    {
+      "sample_id": "S029",
+      "scenario_id": "SC029",
+      "family_id": "audio_device",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S289",
+      "scenario_id": "SC289",
+      "family_id": "audio_device",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S290",
+      "scenario_id": "SC290",
+      "family_id": "audio_device",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S291",
+      "scenario_id": "SC291",
+      "family_id": "audio_device",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S292",
+      "scenario_id": "SC292",
+      "family_id": "audio_device",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S067",
+      "scenario_id": "SC067",
+      "family_id": "audio_bluetooth",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S301",
+      "scenario_id": "SC301",
+      "family_id": "audio_bluetooth",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S302",
+      "scenario_id": "SC302",
+      "family_id": "audio_bluetooth",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S304",
+      "scenario_id": "SC304",
+      "family_id": "audio_bluetooth",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S068",
+      "scenario_id": "SC068",
+      "family_id": "audio_channel",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S305",
+      "scenario_id": "SC305",
+      "family_id": "audio_channel",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S306",
+      "scenario_id": "SC306",
+      "family_id": "audio_channel",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S307",
+      "scenario_id": "SC307",
+      "family_id": "audio_channel",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S308",
+      "scenario_id": "SC308",
+      "family_id": "audio_channel",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S030",
+      "scenario_id": "SC030",
+      "family_id": "audio_distortion",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S293",
+      "scenario_id": "SC293",
+      "family_id": "audio_distortion",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S294",
+      "scenario_id": "SC294",
+      "family_id": "audio_distortion",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S295",
+      "scenario_id": "SC295",
+      "family_id": "audio_distortion",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S296",
+      "scenario_id": "SC296",
+      "family_id": "audio_distortion",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S066",
+      "scenario_id": "SC066",
+      "family_id": "audio_microphone",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S297",
+      "scenario_id": "SC297",
+      "family_id": "audio_microphone",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S298",
+      "scenario_id": "SC298",
+      "family_id": "audio_microphone",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S299",
+      "scenario_id": "SC299",
+      "family_id": "audio_microphone",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S300",
+      "scenario_id": "SC300",
+      "family_id": "audio_microphone",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S026",
+      "scenario_id": "SC026",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S027",
+      "scenario_id": "SC027",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S070",
+      "scenario_id": "SC070",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S281",
+      "scenario_id": "SC281",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S282",
+      "scenario_id": "SC282",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S283",
+      "scenario_id": "SC283",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S284",
+      "scenario_id": "SC284",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S313",
+      "scenario_id": "SC313",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S314",
+      "scenario_id": "SC314",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S315",
+      "scenario_id": "SC315",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S316",
+      "scenario_id": "SC316",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S317",
+      "scenario_id": "SC317",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S318",
+      "scenario_id": "SC318",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S319",
+      "scenario_id": "SC319",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S320",
+      "scenario_id": "SC320",
+      "family_id": "audio_output",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S073",
+      "scenario_id": "SC073",
+      "family_id": "perf_disk",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S345",
+      "scenario_id": "SC345",
+      "family_id": "perf_disk",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S346",
+      "scenario_id": "SC346",
+      "family_id": "perf_disk",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S347",
+      "scenario_id": "SC347",
+      "family_id": "perf_disk",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S348",
+      "scenario_id": "SC348",
+      "family_id": "perf_disk",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S071",
+      "scenario_id": "SC071",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S075",
+      "scenario_id": "SC075",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S337",
+      "scenario_id": "SC337",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S338",
+      "scenario_id": "SC338",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S339",
+      "scenario_id": "SC339",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S340",
+      "scenario_id": "SC340",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S349",
+      "scenario_id": "SC349",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S350",
+      "scenario_id": "SC350",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S351",
+      "scenario_id": "SC351",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S352",
+      "scenario_id": "SC352",
+      "family_id": "perf_cpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S358",
+      "scenario_id": "SC358",
+      "family_id": "perf_power_plan",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S353",
+      "scenario_id": "SC353",
+      "family_id": "perf_gpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S354",
+      "scenario_id": "SC354",
+      "family_id": "perf_gpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S356",
+      "scenario_id": "SC356",
+      "family_id": "perf_gpu",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S034",
+      "scenario_id": "SC034",
+      "family_id": "perf_storage",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S333",
+      "scenario_id": "SC333",
+      "family_id": "perf_storage",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S334",
+      "scenario_id": "SC334",
+      "family_id": "perf_storage",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S335",
+      "scenario_id": "SC335",
+      "family_id": "perf_storage",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S336",
+      "scenario_id": "SC336",
+      "family_id": "perf_storage",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S072",
+      "scenario_id": "SC072",
+      "family_id": "perf_memory",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S341",
+      "scenario_id": "SC341",
+      "family_id": "perf_memory",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S342",
+      "scenario_id": "SC342",
+      "family_id": "perf_memory",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S343",
+      "scenario_id": "SC343",
+      "family_id": "perf_memory",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S344",
+      "scenario_id": "SC344",
+      "family_id": "perf_memory",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S032",
+      "scenario_id": "SC032",
+      "family_id": "perf_startup",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S325",
+      "scenario_id": "SC325",
+      "family_id": "perf_startup",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S326",
+      "scenario_id": "SC326",
+      "family_id": "perf_startup",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S328",
+      "scenario_id": "SC328",
+      "family_id": "perf_startup",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S373",
+      "scenario_id": "SC373",
+      "family_id": "update_restart",
+      "label": "update"
+    },
+    {
+      "sample_id": "S376",
+      "scenario_id": "SC376",
+      "family_id": "update_restart",
+      "label": "update"
+    },
+    {
+      "sample_id": "S079",
+      "scenario_id": "SC079",
+      "family_id": "update_rollback",
+      "label": "update"
+    },
+    {
+      "sample_id": "S389",
+      "scenario_id": "SC389",
+      "family_id": "update_rollback",
+      "label": "update"
+    },
+    {
+      "sample_id": "S390",
+      "scenario_id": "SC390",
+      "family_id": "update_rollback",
+      "label": "update"
+    },
+    {
+      "sample_id": "S391",
+      "scenario_id": "SC391",
+      "family_id": "update_rollback",
+      "label": "update"
+    },
+    {
+      "sample_id": "S392",
+      "scenario_id": "SC392",
+      "family_id": "update_rollback",
+      "label": "update"
+    },
+    {
+      "sample_id": "S078",
+      "scenario_id": "SC078",
+      "family_id": "update_service",
+      "label": "update"
+    },
+    {
+      "sample_id": "S385",
+      "scenario_id": "SC385",
+      "family_id": "update_service",
+      "label": "update"
+    },
+    {
+      "sample_id": "S386",
+      "scenario_id": "SC386",
+      "family_id": "update_service",
+      "label": "update"
+    },
+    {
+      "sample_id": "S387",
+      "scenario_id": "SC387",
+      "family_id": "update_service",
+      "label": "update"
+    },
+    {
+      "sample_id": "S388",
+      "scenario_id": "SC388",
+      "family_id": "update_service",
+      "label": "update"
+    },
+    {
+      "sample_id": "S080",
+      "scenario_id": "SC080",
+      "family_id": "update_compatibility",
+      "label": "update"
+    },
+    {
+      "sample_id": "S394",
+      "scenario_id": "SC394",
+      "family_id": "update_compatibility",
+      "label": "update"
+    },
+    {
+      "sample_id": "S396",
+      "scenario_id": "SC396",
+      "family_id": "update_compatibility",
+      "label": "update"
+    },
+    {
+      "sample_id": "S398",
+      "scenario_id": "SC398",
+      "family_id": "update_policy",
+      "label": "update"
+    },
+    {
+      "sample_id": "S399",
+      "scenario_id": "SC399",
+      "family_id": "update_policy",
+      "label": "update"
+    },
+    {
+      "sample_id": "S400",
+      "scenario_id": "SC400",
+      "family_id": "update_policy",
+      "label": "update"
+    },
+    {
+      "sample_id": "S037",
+      "scenario_id": "SC037",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S038",
+      "scenario_id": "SC038",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S076",
+      "scenario_id": "SC076",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S365",
+      "scenario_id": "SC365",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S366",
+      "scenario_id": "SC366",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S367",
+      "scenario_id": "SC367",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S368",
+      "scenario_id": "SC368",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S369",
+      "scenario_id": "SC369",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S370",
+      "scenario_id": "SC370",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S371",
+      "scenario_id": "SC371",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S372",
+      "scenario_id": "SC372",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S377",
+      "scenario_id": "SC377",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S378",
+      "scenario_id": "SC378",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S379",
+      "scenario_id": "SC379",
+      "family_id": "update_install",
+      "label": "update"
+    },
+    {
+      "sample_id": "S380",
+      "scenario_id": "SC380",
+      "family_id": "update_install",
+      "label": "update"
+    }
+  ],
+  "validation": [
+    {
+      "sample_id": "S001",
+      "scenario_id": "SC001",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S002",
+      "scenario_id": "SC002",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S004",
+      "scenario_id": "SC004",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S045",
+      "scenario_id": "SC045",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S081",
+      "scenario_id": "SC081",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S082",
+      "scenario_id": "SC082",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S083",
+      "scenario_id": "SC083",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S084",
+      "scenario_id": "SC084",
+      "family_id": "power_no_sign",
+      "label": "power"
+    },
+    {
+      "sample_id": "S006",
+      "scenario_id": "SC006",
+      "family_id": "display_blank_after_login",
+      "label": "display"
+    },
+    {
+      "sample_id": "S008",
+      "scenario_id": "SC008",
+      "family_id": "display_blank_after_login",
+      "label": "display"
+    },
+    {
+      "sample_id": "S121",
+      "scenario_id": "SC121",
+      "family_id": "display_blank_after_login",
+      "label": "display"
+    },
+    {
+      "sample_id": "S122",
+      "scenario_id": "SC122",
+      "family_id": "display_blank_after_login",
+      "label": "display"
+    },
+    {
+      "sample_id": "S123",
+      "scenario_id": "SC123",
+      "family_id": "display_blank_after_login",
+      "label": "display"
+    },
+    {
+      "sample_id": "S124",
+      "scenario_id": "SC124",
+      "family_id": "display_blank_after_login",
+      "label": "display"
+    },
+    {
+      "sample_id": "S011",
+      "scenario_id": "SC011",
+      "family_id": "stop_memory",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S014",
+      "scenario_id": "SC014",
+      "family_id": "stop_memory",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S161",
+      "scenario_id": "SC161",
+      "family_id": "stop_memory",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S162",
+      "scenario_id": "SC162",
+      "family_id": "stop_memory",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S163",
+      "scenario_id": "SC163",
+      "family_id": "stop_memory",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S164",
+      "scenario_id": "SC164",
+      "family_id": "stop_memory",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S015",
+      "scenario_id": "SC015",
+      "family_id": "stop_unknown",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S016",
+      "scenario_id": "SC016",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S019",
+      "scenario_id": "SC019",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S057",
+      "scenario_id": "SC057",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S201",
+      "scenario_id": "SC201",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S202",
+      "scenario_id": "SC202",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S203",
+      "scenario_id": "SC203",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S204",
+      "scenario_id": "SC204",
+      "family_id": "boot_no_device",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S021",
+      "scenario_id": "SC021",
+      "family_id": "network_ssid",
+      "label": "network"
+    },
+    {
+      "sample_id": "S262",
+      "scenario_id": "SC262",
+      "family_id": "network_ssid",
+      "label": "network"
+    },
+    {
+      "sample_id": "S263",
+      "scenario_id": "SC263",
+      "family_id": "network_ssid",
+      "label": "network"
+    },
+    {
+      "sample_id": "S264",
+      "scenario_id": "SC264",
+      "family_id": "network_ssid",
+      "label": "network"
+    },
+    {
+      "sample_id": "S024",
+      "scenario_id": "SC024",
+      "family_id": "network_radio",
+      "label": "network"
+    },
+    {
+      "sample_id": "S273",
+      "scenario_id": "SC273",
+      "family_id": "network_radio",
+      "label": "network"
+    },
+    {
+      "sample_id": "S274",
+      "scenario_id": "SC274",
+      "family_id": "network_radio",
+      "label": "network"
+    },
+    {
+      "sample_id": "S275",
+      "scenario_id": "SC275",
+      "family_id": "network_radio",
+      "label": "network"
+    },
+    {
+      "sample_id": "S276",
+      "scenario_id": "SC276",
+      "family_id": "network_radio",
+      "label": "network"
+    },
+    {
+      "sample_id": "S028",
+      "scenario_id": "SC028",
+      "family_id": "audio_app",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S285",
+      "scenario_id": "SC285",
+      "family_id": "audio_app",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S286",
+      "scenario_id": "SC286",
+      "family_id": "audio_app",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S287",
+      "scenario_id": "SC287",
+      "family_id": "audio_app",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S288",
+      "scenario_id": "SC288",
+      "family_id": "audio_app",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S033",
+      "scenario_id": "SC033",
+      "family_id": "perf_thermal",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S074",
+      "scenario_id": "SC074",
+      "family_id": "perf_thermal",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S329",
+      "scenario_id": "SC329",
+      "family_id": "perf_thermal",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S330",
+      "scenario_id": "SC330",
+      "family_id": "perf_thermal",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S331",
+      "scenario_id": "SC331",
+      "family_id": "perf_thermal",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S332",
+      "scenario_id": "SC332",
+      "family_id": "perf_thermal",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S036",
+      "scenario_id": "SC036",
+      "family_id": "update_download",
+      "label": "update"
+    },
+    {
+      "sample_id": "S040",
+      "scenario_id": "SC040",
+      "family_id": "update_download",
+      "label": "update"
+    },
+    {
+      "sample_id": "S361",
+      "scenario_id": "SC361",
+      "family_id": "update_download",
+      "label": "update"
+    },
+    {
+      "sample_id": "S362",
+      "scenario_id": "SC362",
+      "family_id": "update_download",
+      "label": "update"
+    },
+    {
+      "sample_id": "S363",
+      "scenario_id": "SC363",
+      "family_id": "update_download",
+      "label": "update"
+    },
+    {
+      "sample_id": "S364",
+      "scenario_id": "SC364",
+      "family_id": "update_download",
+      "label": "update"
+    }
+  ],
+  "test": [
+    {
+      "sample_id": "S003",
+      "scenario_id": "SC003",
+      "family_id": "power_adapter",
+      "label": "power"
+    },
+    {
+      "sample_id": "S005",
+      "scenario_id": "SC005",
+      "family_id": "power_adapter",
+      "label": "power"
+    },
+    {
+      "sample_id": "S043",
+      "scenario_id": "SC043",
+      "family_id": "power_adapter",
+      "label": "power"
+    },
+    {
+      "sample_id": "S085",
+      "scenario_id": "SC085",
+      "family_id": "power_adapter",
+      "label": "power"
+    },
+    {
+      "sample_id": "S086",
+      "scenario_id": "SC086",
+      "family_id": "power_adapter",
+      "label": "power"
+    },
+    {
+      "sample_id": "S087",
+      "scenario_id": "SC087",
+      "family_id": "power_adapter",
+      "label": "power"
+    },
+    {
+      "sample_id": "S007",
+      "scenario_id": "SC007",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S010",
+      "scenario_id": "SC010",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S049",
+      "scenario_id": "SC049",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S125",
+      "scenario_id": "SC125",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S126",
+      "scenario_id": "SC126",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S127",
+      "scenario_id": "SC127",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S128",
+      "scenario_id": "SC128",
+      "family_id": "display_external",
+      "label": "display"
+    },
+    {
+      "sample_id": "S051",
+      "scenario_id": "SC051",
+      "family_id": "stop_dpc",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S173",
+      "scenario_id": "SC173",
+      "family_id": "stop_dpc",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S174",
+      "scenario_id": "SC174",
+      "family_id": "stop_dpc",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S175",
+      "scenario_id": "SC175",
+      "family_id": "stop_dpc",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S176",
+      "scenario_id": "SC176",
+      "family_id": "stop_dpc",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S197",
+      "scenario_id": "SC197",
+      "family_id": "stop_kernel",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S198",
+      "scenario_id": "SC198",
+      "family_id": "stop_kernel",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S199",
+      "scenario_id": "SC199",
+      "family_id": "stop_kernel",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S200",
+      "scenario_id": "SC200",
+      "family_id": "stop_kernel",
+      "label": "stop_error"
+    },
+    {
+      "sample_id": "S017",
+      "scenario_id": "SC017",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S020",
+      "scenario_id": "SC020",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S059",
+      "scenario_id": "SC059",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S205",
+      "scenario_id": "SC205",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S206",
+      "scenario_id": "SC206",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S207",
+      "scenario_id": "SC207",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S208",
+      "scenario_id": "SC208",
+      "family_id": "boot_logo_loop",
+      "label": "boot"
+    },
+    {
+      "sample_id": "S277",
+      "scenario_id": "SC277",
+      "family_id": "network_latency",
+      "label": "network"
+    },
+    {
+      "sample_id": "S278",
+      "scenario_id": "SC278",
+      "family_id": "network_latency",
+      "label": "network"
+    },
+    {
+      "sample_id": "S279",
+      "scenario_id": "SC279",
+      "family_id": "network_latency",
+      "label": "network"
+    },
+    {
+      "sample_id": "S280",
+      "scenario_id": "SC280",
+      "family_id": "network_latency",
+      "label": "network"
+    },
+    {
+      "sample_id": "S065",
+      "scenario_id": "SC065",
+      "family_id": "network_authentication",
+      "label": "network"
+    },
+    {
+      "sample_id": "S257",
+      "scenario_id": "SC257",
+      "family_id": "network_authentication",
+      "label": "network"
+    },
+    {
+      "sample_id": "S258",
+      "scenario_id": "SC258",
+      "family_id": "network_authentication",
+      "label": "network"
+    },
+    {
+      "sample_id": "S259",
+      "scenario_id": "SC259",
+      "family_id": "network_authentication",
+      "label": "network"
+    },
+    {
+      "sample_id": "S260",
+      "scenario_id": "SC260",
+      "family_id": "network_authentication",
+      "label": "network"
+    },
+    {
+      "sample_id": "S069",
+      "scenario_id": "SC069",
+      "family_id": "audio_service",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S309",
+      "scenario_id": "SC309",
+      "family_id": "audio_service",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S310",
+      "scenario_id": "SC310",
+      "family_id": "audio_service",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S311",
+      "scenario_id": "SC311",
+      "family_id": "audio_service",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S312",
+      "scenario_id": "SC312",
+      "family_id": "audio_service",
+      "label": "audio"
+    },
+    {
+      "sample_id": "S031",
+      "scenario_id": "SC031",
+      "family_id": "perf_multiapp",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S035",
+      "scenario_id": "SC035",
+      "family_id": "perf_multiapp",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S321",
+      "scenario_id": "SC321",
+      "family_id": "perf_multiapp",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S322",
+      "scenario_id": "SC322",
+      "family_id": "perf_multiapp",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S323",
+      "scenario_id": "SC323",
+      "family_id": "perf_multiapp",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S324",
+      "scenario_id": "SC324",
+      "family_id": "perf_multiapp",
+      "label": "performance"
+    },
+    {
+      "sample_id": "S077",
+      "scenario_id": "SC077",
+      "family_id": "update_storage",
+      "label": "update"
+    },
+    {
+      "sample_id": "S381",
+      "scenario_id": "SC381",
+      "family_id": "update_storage",
+      "label": "update"
+    },
+    {
+      "sample_id": "S382",
+      "scenario_id": "SC382",
+      "family_id": "update_storage",
+      "label": "update"
+    },
+    {
+      "sample_id": "S383",
+      "scenario_id": "SC383",
+      "family_id": "update_storage",
+      "label": "update"
+    },
+    {
+      "sample_id": "S384",
+      "scenario_id": "SC384",
+      "family_id": "update_storage",
+      "label": "update"
+    }
+  ]
+}

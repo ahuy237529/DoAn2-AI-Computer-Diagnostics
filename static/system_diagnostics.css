@@ -1,0 +1,116 @@
+.sd {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    gap: 20px
+}
+
+.sd-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap
+}
+
+.sd-header h1 {
+    margin: 4px 0;
+    font-size: clamp(25px, 4vw, 36px)
+}
+
+.sd-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #148078
+}
+
+.sd-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 16px
+}
+
+.sd-card {
+    background: #fff;
+    color: #18323c;
+    border: 1px solid #dce5e8;
+    border-radius: 14px;
+    padding: 20px;
+    min-width: 0;
+    box-shadow: 0 3px 12px #18323c08
+}
+
+.sd-card h2 {
+    font-size: 16px;
+    margin: 0 0 12px
+}
+
+.sd-value {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 12px
+}
+
+.sd-card progress {
+    display: block;
+    width: 100%;
+    height: 12px;
+    accent-color: #148078;
+    margin: 8px 0
+}
+
+.sd-card progress.sd-warning {
+    accent-color: #b45309
+}
+
+.sd-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 16px
+}
+
+.sd-card dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px
+}
+
+.sd-card dd {
+    margin: 0;
+    text-align: right
+}
+
+.sd-muted {
+    font-size: 13px;
+    opacity: .8
+}
+
+.sd-alert {
+    background: #fff3df;
+    color: #854d0e;
+    border-radius: 8px;
+    padding: 12px
+}
+
+.sd-table {
+    overflow: auto
+}
+
+.sd-table table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.sd-table th,
+.sd-table td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e0e8eb
+}
+
+.sd-table td:last-child,
+.sd-table th:last-child {
+    text-align: right
+}

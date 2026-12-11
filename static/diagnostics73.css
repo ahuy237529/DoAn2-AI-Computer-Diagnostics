@@ -1,0 +1,273 @@
+/* Scoped styles for knowledge and system diagnostics. */
+.k73,
+.d73 {
+    max-width: 1200px;
+    margin-inline: auto;
+    min-width: 0
+}
+
+.k73 .page-heading,
+.d73 .sd-header {
+    margin-bottom: 20px
+}
+
+.k73 .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 12px
+}
+
+.k73 .search-field {
+    flex: 1 1 240px;
+    min-width: 0
+}
+
+.k73 .filter-bar input,
+.k73 .filter-bar select {
+    width: 100%
+}
+
+.k73 .knowledge-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start
+}
+
+.k73 .knowledge-card {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #dce6e8;
+    border-radius: 14px;
+    background: #fff;
+    overflow-wrap: anywhere
+}
+
+.k73 .knowledge-card h2 {
+    font-size: 1.1rem;
+    line-height: 1.45;
+    margin: 12px 0 8px
+}
+
+.k73 .knowledge-card details {
+    margin: 12px 0;
+    padding: 12px 0;
+    border-top: 1px solid #e3ebed
+}
+
+.k73 .knowledge-card .source {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px
+}
+
+.k73 .empty {
+    grid-column: 1/-1
+}
+
+.d73 {
+    display: grid;
+    gap: 16px;
+    color: #15343e
+}
+
+.d73 .sd-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 0
+}
+
+.d73 .sd-header h1 {
+    margin: 0 0 6px
+}
+
+.d73 .sd-header p {
+    color: #526b75;
+    margin: 0
+}
+
+.d73 .sd-header form,
+.d73-nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0
+}
+
+.d73 .sd-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px
+}
+
+.d73 .sd-card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #dce6e8;
+    border-radius: 14px;
+    padding: 20px;
+    overflow-wrap: anywhere
+}
+
+.d73 .sd-card h2 {
+    font-size: 1.08rem;
+    margin: 0 0 12px
+}
+
+.d73 .sd-card h3 {
+    font-size: 1rem;
+    margin: 16px 0 8px
+}
+
+.d73 .sd-value {
+    font-size: 2rem;
+    display: block;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3
+}
+
+.d73 progress {
+    display: block;
+    width: 100%;
+    height: 9px;
+    margin: 12px 0;
+    appearance: none;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #e5edee;
+    color: #148078
+}
+
+.d73 progress::-webkit-progress-bar {
+    background: #e5edee
+}
+
+.d73 progress::-webkit-progress-value {
+    background: #148078
+}
+
+.d73 progress::-moz-progress-bar {
+    background: #148078
+}
+
+.d73 progress.sd-warning::-webkit-progress-value {
+    background: #b77925
+}
+
+.d73 progress.sd-warning::-moz-progress-bar {
+    background: #b77925
+}
+
+.d73 .sd-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start
+}
+
+.d73 .sd-alert {
+    background: #fff5e5;
+    color: #785015;
+    border: 1px solid #f1dfbf;
+    border-radius: 8px;
+    padding: 10px 12px
+}
+
+.d73 .sd-muted,
+.d73 small {
+    color: #526b75;
+    font-size: .88rem
+}
+
+.d73 .sd-table {
+    overflow-x: auto;
+    max-width: 100%
+}
+
+.d73 table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums
+}
+
+.d73 th,
+.d73 td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5edee;
+    white-space: nowrap
+}
+
+.d73 th {
+    font-weight: 600;
+    color: #526b75;
+    background: #f5f8f8
+}
+
+.d73 dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px
+}
+
+.d73 dd {
+    margin: 0
+}
+
+.d73 details summary,
+.k73 details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #175d58
+}
+
+.d73 .d73-privacy {
+    font-size: .85rem
+}
+
+.d73 .sd-card ul {
+    padding-left: 22px
+}
+
+.d73 .sd-card li+li {
+    margin-top: 8px
+}
+
+@media(max-width:1050px) {
+    .d73 .sd-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:640px) {
+
+    .k73 .knowledge-grid,
+    .d73 .sd-details {
+        grid-template-columns: 1fr
+    }
+
+    .d73 .sd-card,
+    .k73 .knowledge-card {
+        padding: 14px
+    }
+
+    .d73 .sd-header form {
+        width: 100%
+    }
+
+    .d73 .sd-value {
+        font-size: 1.65rem
+    }
+}
+
+@media(max-width:350px) {
+    .d73 .sd-grid {
+        grid-template-columns: 1fr
+    }
+}

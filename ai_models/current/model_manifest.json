@@ -1,0 +1,30 @@
+{
+  "model_role": "development_only",
+  "model_type": "Logistic Regression",
+  "seed": 42,
+  "data_sha256": "0489fbf6b93cbe95550fe43484d52d17c9476d471ae80a118d429dfdaf54f594",
+  "model_sha256": "bb6ca6d9d365dc0f570b649abab75da1693a241143727ceea12203f9b9cb600f",
+  "samples": 325,
+  "label_mapping": {
+    "power": "Nguồn",
+    "display": "Hiển thị",
+    "stop_error": "Màn hình dừng / mã lỗi",
+    "boot": "Khởi động",
+    "network": "Mạng",
+    "audio": "Âm thanh",
+    "performance": "Hiệu năng / nhiệt độ",
+    "update": "Cập nhật"
+  },
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0"
+  },
+  "limitations": [
+    "Reviewed illustrative data is not independent real-world evidence",
+    "No calibrated confidence or unknown-class detection"
+  ],
+  "evaluation_file": "metrics.json",
+  "evaluation_applies_to": "exported_model_on_heldout_groups"
+}

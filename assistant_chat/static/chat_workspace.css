@@ -1,0 +1,598 @@
+.cw-home,
+.cw-shell {
+    max-width: 1440px;
+    margin: auto;
+    min-width: 0
+}
+
+.cw-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px
+}
+
+.cw-heading h1 {
+    font-size: clamp(1.45rem, 2.6vw, 2rem);
+    margin: 4px 0
+}
+
+.cw-heading p {
+    margin: 4px 0;
+    color: #526d77
+}
+
+.cw-heading .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+.cw-welcome {
+    text-align: center;
+    padding: 36px 20px
+}
+
+.cw-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+    background: #dcefeb;
+    color: #11665e;
+    font-weight: 700;
+    flex: none
+}
+
+.cw-topics {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px
+}
+
+.cw-topics span {
+    border: 1px solid #d7e5e5;
+    padding: 8px 12px;
+    border-radius: 12px
+}
+
+.cw-session-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 8px;
+    border-bottom: 1px solid #e2e8e9;
+    color: #173943;
+    text-decoration: none
+}
+
+.cw-session-list a:hover {
+    background: #edf6f3
+}
+
+.cw-session-list small {
+    display: block;
+    color: #526d77
+}
+
+.cw-shell .chat-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 245px;
+    gap: 18px;
+    align-items: start
+}
+
+.cw-thread {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: calc(100dvh - 245px);
+    min-height: 420px;
+    background: white;
+    border: 1px solid #dbe5e7;
+    border-radius: 18px;
+    overflow: hidden
+}
+
+.cw-scroll {
+    overflow: auto;
+    flex: 1;
+    min-height: 0;
+    padding: 20px;
+    overscroll-behavior: contain
+}
+
+.cw-shell .chat-turn {
+    border: 0;
+    box-shadow: none;
+    background: none;
+    padding: 0;
+    margin: 0 0 22px;
+    overflow: visible
+}
+
+.cw-shell .user-bubble {
+    margin: 0 0 16px auto;
+    width: fit-content;
+    max-width: 84%;
+    border: 0;
+    border-radius: 16px 16px 4px 16px;
+    background: #087e75;
+    color: white;
+    padding: 12px 16px;
+    overflow-wrap: anywhere
+}
+
+.cw-shell .user-bubble small {
+    color: #def5f0
+}
+
+.cw-shell .user-bubble p {
+    color: white;
+    margin: 0
+}
+
+.cw-shell .answer-bubble {
+    max-width: 95%;
+    padding: 14px 16px;
+    border: 1px solid #e1e9e9;
+    border-radius: 4px 16px 16px;
+    background: #f8fafb;
+    overflow-wrap: anywhere
+}
+
+.cw-ai-name {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 10px
+}
+
+.cw-shell .answer-bubble>.badge {
+    margin-bottom: 8px
+}
+
+.cw-shell .answer-bubble h3 {
+    margin-top: 12px
+}
+
+.cw-shell .answer-bubble details {
+    margin: 10px 0
+}
+
+.cw-shell .chat-composer {
+    flex: none;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid #dce7e7;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 12px 16px;
+    max-height: 48%;
+    overflow: auto
+}
+
+.cw-shell .chat-composer h2 {
+    font-size: 1rem;
+    margin: 0
+}
+
+.cw-shell .chat-composer .muted {
+    display: none
+}
+
+.cw-shell .chat-composer textarea {
+    min-height: 58px;
+    max-height: 150px;
+    resize: vertical
+}
+
+.cw-shell .chat-composer .field {
+    margin-bottom: 8px
+}
+
+.cw-shell .chat-composer .checkbox-field {
+    font-size: .82rem
+}
+
+.cw-shell #chat-wait {
+    margin: 6px 0 0;
+    font-size: .75rem
+}
+
+.cw-empty {
+    text-align: center;
+    padding: 35px 10px;
+    color: #526d77
+}
+
+.cw-shell .chat-layout>aside .panel {
+    padding: 16px;
+    margin-bottom: 12px
+}
+
+.cw-shell .chat-layout>aside {
+    min-width: 0
+}
+
+.cw-shell .chat-pagination {
+    margin: 10px 0
+}
+
+.cw-shell .chat-composer button {
+    min-height: 38px
+}
+
+@media(max-width:1050px) {
+    .cw-shell .chat-layout {
+        grid-template-columns: 1fr
+    }
+
+    .cw-shell .chat-layout>aside {
+        order: 2
+    }
+
+    .cw-thread {
+        height: calc(100dvh - 220px)
+    }
+}
+
+@media(max-width:600px) {
+    .cw-heading {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .cw-thread {
+        height: 70dvh;
+        min-height: 380px
+    }
+
+    .cw-scroll {
+        padding: 10px
+    }
+
+    .cw-shell .answer-bubble {
+        max-width: 100%;
+        padding: 10px
+    }
+
+    .cw-shell .user-bubble {
+        max-width: 94%
+    }
+
+    .cw-shell .chat-composer {
+        padding: 10px;
+        max-height: 55%
+    }
+
+    .cw-session-list a {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .cw-shell .chat-layout>aside .chat-info {
+        display: block
+    }
+}
+
+.cw-topics button {
+    background: #fff;
+    color: #173943;
+    border: 1px solid #d7e5e5;
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font: inherit
+}
+
+.cw-topics button:hover,
+.cw-topics button:focus-visible {
+    background: #edf6f3;
+    border-color: #148078;
+    outline-offset: 3px
+}
+
+.cw-quick-form {
+    max-width: 760px;
+    margin: 24px auto 12px;
+    text-align: left;
+    padding: 20px;
+    border: 1px solid #dbe5e7;
+    border-radius: 18px;
+    background: #fff
+}
+
+.cw-quick-form select,
+.cw-quick-form textarea {
+    width: 100%;
+    box-sizing: border-box
+}
+
+.cw-quick-form textarea {
+    min-height: 96px;
+    resize: vertical
+}
+
+.cw-send-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px
+}
+
+.cw-send-row button {
+    flex: none
+}
+
+.cw-advanced {
+    display: inline-block;
+    margin-top: 8px;
+    color: #11665e;
+    font-size: .88rem
+}
+
+@media(max-width:600px) {
+    .cw-quick-form {
+        padding: 12px
+    }
+
+    .cw-send-row {
+        align-items: stretch;
+        flex-direction: column
+    }
+}
+
+/* Stage 6.3 compact conversation layout */
+.cw-shell {
+    max-width: 1000px
+}
+
+.cw-shell .chat-layout {
+    display: block
+}
+
+.cw-shell .cw-heading {
+    margin-bottom: 12px
+}
+
+.cw-shell .cw-heading h1 {
+    font-size: 1.45rem
+}
+
+.cw-shell .cw-heading p {
+    font-size: .82rem
+}
+
+.cw-shell .cw-thread {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    display: block
+}
+
+.cw-shell .cw-scroll {
+    overflow: visible;
+    padding: 12px 4px 24px;
+    min-height: 180px
+}
+
+.cw-shell .chat-composer {
+    position: sticky;
+    bottom: 0;
+    z-index: 20;
+    max-height: none;
+    overflow: visible;
+    border: 1px solid #dbe5e7;
+    border-radius: 18px;
+    padding: 10px 12px;
+    background: #fff;
+    box-shadow: 0 -4px 20px #15343e0b
+}
+
+.cw-shell .answer-bubble {
+    background: transparent;
+    border: 0;
+    max-width: 100%;
+    padding: 8px 4px 16px;
+    line-height: 1.65
+}
+
+.cw-shell .answer-bubble h3 {
+    font-size: 1rem
+}
+
+.cw-shell .answer-bubble details {
+    font-size: .83rem;
+    margin: 6px 0;
+    padding: 4px 0;
+    background: transparent;
+    border: 0
+}
+
+.cw-shell .answer-bubble summary {
+    cursor: pointer;
+    color: #526d77
+}
+
+.cw-shell .user-bubble {
+    background: #e2f1ed;
+    color: #15343e
+}
+
+.cw-shell .user-bubble p {
+    color: #15343e
+}
+
+.cw-shell .user-bubble small {
+    color: #526d77;
+    font-size: .7rem
+}
+
+.cw-shell .answer-bubble>.badge {
+    font-size: .72rem
+}
+
+.cw-input-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px
+}
+
+.cw-shell .chat-composer textarea {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    min-height: 44px;
+    max-height: 108px;
+    resize: vertical;
+    border: 0;
+    background: #f2f6f7;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 1rem
+}
+
+.cw-input-row button {
+    flex: none;
+    white-space: nowrap
+}
+
+.cw-options {
+    margin-top: 6px;
+    font-size: .8rem
+}
+
+.cw-options summary {
+    cursor: pointer;
+    color: #526d77;
+    width: fit-content
+}
+
+.cw-option-body {
+    padding: 8px 0;
+    display: grid;
+    gap: 8px
+}
+
+.cw-option-body label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: .8rem;
+    margin: 0
+}
+
+.cw-option-body input[type=checkbox] {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    margin-top: 3px
+}
+
+.cw-menu {
+    position: relative
+}
+
+.cw-menu summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 8px 12px;
+    border: 1px solid #dbe5e7;
+    border-radius: 8px;
+    background: white
+}
+
+.cw-menu>div {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    z-index: 35;
+    background: white;
+    border: 1px solid #dbe5e7;
+    border-radius: 10px;
+    padding: 12px;
+    width: min(250px, 75vw);
+    box-shadow: 0 8px 24px #0001
+}
+
+.cw-menu a {
+    display: block;
+    padding: 6px 0
+}
+
+.cw-menu p {
+    overflow-wrap: anywhere
+}
+
+.cw-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%)
+}
+
+.cw-shell .chat-composer #chat-wait {
+    font-size: .72rem
+}
+
+.cw-home .cw-welcome {
+    padding: 24px 16px
+}
+
+.cw-home .cw-quick-form {
+    margin-top: 16px;
+    padding: 12px
+}
+
+.cw-home .cw-quick-form textarea {
+    min-height: 72px
+}
+
+.cw-home .cw-quick-form .field {
+    margin-bottom: 8px
+}
+
+.cw-home .cw-send-row {
+    margin-top: 8px
+}
+
+@media(max-width:600px) {
+    .cw-shell .cw-heading {
+        gap: 8px
+    }
+
+    .cw-shell .cw-scroll {
+        padding: 8px 0 16px
+    }
+
+    .cw-shell .chat-composer {
+        padding: 8px
+    }
+
+    .cw-shell .answer-bubble {
+        padding: 6px 0
+    }
+
+    .cw-menu>div {
+        right: auto;
+        left: 0
+    }
+
+    .cw-input-row button {
+        padding: 8px
+    }
+
+    .cw-home .cw-send-row {
+        flex-direction: row;
+        align-items: center
+    }
+}

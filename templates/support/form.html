@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}{{ title }} · DoAn2{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'management72.css' %}">{% endblock %}
+{% block content %}
+<div class="m72 m72-form-page">
+  <header class="page-heading"><h1>{{ title }}</h1>{% if upload %}<p>Mô tả triệu chứng và những bước bạn đã thử.</p>{% endif %}</header>
+  <section class="panel">
+    {% if device_hint and not has_devices %}
+      <div class="empty"><h2>Bạn cần thêm thiết bị trước</h2><a class="button" href="{% url 'devices' %}?next=incident">Thêm thiết bị và tiếp tục</a></div>
+    {% else %}
+      <form method="post" {% if upload %}enctype="multipart/form-data"{% endif %}>
+        {% csrf_token %}
+        {% include 'ui/fields.html' %}
+        {% if upload %}
+          <div id="image-preview" hidden><img alt="Ảnh xem trước trước khi gửi"><button type="button" class="text-link" id="remove-image">Bỏ ảnh đã chọn</button></div>
+        {% endif %}
+        <div class="actions"><button class="button">{{ button }}</button>{% if back_url %}<a class="button secondary" href="{{ back_url }}">Hủy</a>{% endif %}</div>
+      </form>
+      {% if upload and has_devices %}<p class="m72-form-footer"><a href="{% url 'devices' %}?next=incident">Thêm thiết bị khác</a></p>{% elif not upload and not device_form %}<p class="m72-form-footer">Đã có tài khoản? <a href="{% url 'login' %}">Đăng nhập</a></p>{% endif %}
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

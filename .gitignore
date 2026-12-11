@@ -1,0 +1,66 @@
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+.local-secret
+.env
+.idea/
+
+backups/
+preview.sqlite3
+package.json
+preview_launcher.py
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Local secrets
+.local-secret
+.env
+.env.*
+!.env.example
+
+# Private database
+*.sqlite3
+*.sqlite3-*
+
+# User uploads
+/media/
+
+# Backups and temporary files
+backups/
+*backup*/
+*.bak
+*.bak.*
+*.log
+test_result_*.txt
+
+# Generated static files
+/staticfiles/
+
+# AI model backups
+/ai_models/backup_*/
+/ai_models/code_backup_*/
+/ai_models/staging_*/
+/ai_models/candidate_400/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Dataset backups
+/data/symptoms_backup_*.jsonl
+/data/symptoms_review_backup.csv
+/data/symptoms_review_before_ai.csv
+

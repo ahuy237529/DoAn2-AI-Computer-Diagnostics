@@ -1,0 +1,599 @@
+{
+  "scope": "development_only",
+  "labels": [
+    "power",
+    "display",
+    "stop_error",
+    "boot",
+    "network",
+    "audio",
+    "performance",
+    "update"
+  ],
+  "selected_model": "Logistic Regression",
+  "split_counts": {
+    "train": 271,
+    "validation": 54,
+    "test": 54
+  },
+  "validation": {
+    "Logistic Regression": {
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.819740675990676,
+      "classification_report": {
+        "power": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 8.0
+        },
+        "display": {
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1-score": 0.9230769230769231,
+          "support": 6.0
+        },
+        "stop_error": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.75,
+          "support": 7.0
+        },
+        "boot": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1-score": 0.9333333333333333,
+          "support": 7.0
+        },
+        "network": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 9.0
+        },
+        "audio": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 5.0
+        },
+        "performance": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4444444444444444,
+          "support": 6.0
+        },
+        "update": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.9090909090909091,
+          "support": 6.0
+        },
+        "accuracy": 0.8333333333333334,
+        "macro avg": {
+          "precision": 0.8373511904761904,
+          "recall": 0.8363095238095237,
+          "f1-score": 0.819740675990676,
+          "support": 54.0
+        },
+        "weighted avg": {
+          "precision": 0.8426146384479717,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8203624564735676,
+          "support": 54.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "errors": [
+        {
+          "sample_id": "S014",
+          "expected": "stop_error",
+          "predicted": "display"
+        },
+        {
+          "sample_id": "S274",
+          "expected": "network",
+          "predicted": "power"
+        },
+        {
+          "sample_id": "S275",
+          "expected": "network",
+          "predicted": "audio"
+        },
+        {
+          "sample_id": "S276",
+          "expected": "network",
+          "predicted": "power"
+        },
+        {
+          "sample_id": "S033",
+          "expected": "performance",
+          "predicted": "stop_error"
+        },
+        {
+          "sample_id": "S074",
+          "expected": "performance",
+          "predicted": "stop_error"
+        },
+        {
+          "sample_id": "S329",
+          "expected": "performance",
+          "predicted": "stop_error"
+        },
+        {
+          "sample_id": "S332",
+          "expected": "performance",
+          "predicted": "boot"
+        },
+        {
+          "sample_id": "S040",
+          "expected": "update",
+          "predicted": "performance"
+        }
+      ]
+    },
+    "Linear SVM": {
+      "accuracy": 0.7962962962962963,
+      "macro_f1": 0.7911897313213103,
+      "classification_report": {
+        "power": {
+          "precision": 0.7272727272727273,
+          "recall": 1.0,
+          "f1-score": 0.8421052631578947,
+          "support": 8.0
+        },
+        "display": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6.0
+        },
+        "stop_error": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.75,
+          "support": 7.0
+        },
+        "boot": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.7692307692307693,
+          "support": 7.0
+        },
+        "network": {
+          "precision": 0.8571428571428571,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.75,
+          "support": 9.0
+        },
+        "audio": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 5.0
+        },
+        "performance": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 6.0
+        },
+        "update": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.9090909090909091,
+          "support": 6.0
+        },
+        "accuracy": 0.7962962962962963,
+        "macro avg": {
+          "precision": 0.8022186147186148,
+          "recall": 0.800595238095238,
+          "f1-score": 0.7911897313213103,
+          "support": 54.0
+        },
+        "weighted avg": {
+          "precision": 0.7999839666506333,
+          "recall": 0.7962962962962963,
+          "f1-score": 0.7874343979607138,
+          "support": 54.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "errors": [
+        {
+          "sample_id": "S014",
+          "expected": "stop_error",
+          "predicted": "performance"
+        },
+        {
+          "sample_id": "S016",
+          "expected": "boot",
+          "predicted": "power"
+        },
+        {
+          "sample_id": "S201",
+          "expected": "boot",
+          "predicted": "network"
+        },
+        {
+          "sample_id": "S274",
+          "expected": "network",
+          "predicted": "power"
+        },
+        {
+          "sample_id": "S275",
+          "expected": "network",
+          "predicted": "audio"
+        },
+        {
+          "sample_id": "S276",
+          "expected": "network",
+          "predicted": "power"
+        },
+        {
+          "sample_id": "S033",
+          "expected": "performance",
+          "predicted": "stop_error"
+        },
+        {
+          "sample_id": "S074",
+          "expected": "performance",
+          "predicted": "stop_error"
+        },
+        {
+          "sample_id": "S329",
+          "expected": "performance",
+          "predicted": "stop_error"
+        },
+        {
+          "sample_id": "S332",
+          "expected": "performance",
+          "predicted": "boot"
+        },
+        {
+          "sample_id": "S040",
+          "expected": "update",
+          "predicted": "performance"
+        }
+      ]
+    }
+  },
+  "test": {
+    "accuracy": 0.9074074074074074,
+    "macro_f1": 0.8945489817200344,
+    "classification_report": {
+      "power": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "display": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "stop_error": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1-score": 0.9473684210526315,
+        "support": 9.0
+      },
+      "boot": {
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7692307692307693,
+        "support": 7.0
+      },
+      "network": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1-score": 0.9473684210526315,
+        "support": 9.0
+      },
+      "audio": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "performance": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "update": {
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1-score": 0.8333333333333334,
+        "support": 5.0
+      },
+      "accuracy": 0.9074074074074074,
+      "macro avg": {
+        "precision": 0.918452380952381,
+        "recall": 0.893452380952381,
+        "f1-score": 0.8945489817200344,
+        "support": 54.0
+      },
+      "weighted avg": {
+        "precision": 0.9186067019400352,
+        "recall": 0.9074074074074074,
+        "f1-score": 0.9038603534217567,
+        "support": 54.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "errors": [
+      {
+        "sample_id": "S017",
+        "expected": "boot",
+        "predicted": "update"
+      },
+      {
+        "sample_id": "S207",
+        "expected": "boot",
+        "predicted": "stop_error"
+      },
+      {
+        "sample_id": "S309",
+        "expected": "audio",
+        "predicted": "boot"
+      },
+      {
+        "sample_id": "S311",
+        "expected": "audio",
+        "predicted": "update"
+      },
+      {
+        "sample_id": "S322",
+        "expected": "performance",
+        "predicted": "network"
+      }
+    ]
+  }
+}

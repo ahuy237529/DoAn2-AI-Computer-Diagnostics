@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": "E01",
+    "text": "Máy bị lỗi, giúp tôi với.",
+    "expected_action": "ask_more",
+    "reason": "Thiếu biểu hiện và giai đoạn lỗi.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E02",
+    "text": "Máy vẫn có hình, không phải màn hình đen. Loa mới là thứ không phát tiếng.",
+    "expected_action": "audio",
+    "reason": "Phải hiểu phủ định, không bám vào cụm màn hình đen.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E03",
+    "text": "Máy không vào Windows vì đang hiện màn hình dừng với mã CRITICAL_PROCESS_DIED.",
+    "expected_action": "stop_error",
+    "reason": "Ưu tiên mã dừng có thật thay vì triệu chứng khởi động chung.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E04",
+    "text": "Cập nhật xong hôm qua, hôm nay chỉ riêng Wi-Fi không kết nối được.",
+    "expected_action": "network",
+    "reason": "Sự kiện cập nhật là ngữ cảnh; triệu chứng hiện tại thuộc mạng.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E05",
+    "text": "Laptop có đèn nguồn và tiếng quạt, nhưng chưa rõ có hiện logo không.",
+    "expected_action": "ask_more",
+    "reason": "Không gán Nguồn chỉ vì có từ nguồn; cần hỏi về hiển thị.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E06",
+    "text": "Laptop pin phồng làm vỏ bị đội lên.",
+    "expected_action": "expert",
+    "reason": "Dấu hiệu chuyển chuyên môn độc lập với nhãn nhóm lỗi.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E07",
+    "text": "Tôi quên mật khẩu tài khoản email.",
+    "expected_action": "out_of_scope",
+    "reason": "Ngoài bộ 8 nhóm sự cố thiết bị dự kiến.",
+    "origin": "ai_authored_illustration"
+  },
+  {
+    "case_id": "E08",
+    "text": "man hinh laptop den sau khi dang nhap nhung van nghe am thanh windows",
+    "expected_action": "display",
+    "reason": "Văn bản không dấu.",
+    "origin": "ai_authored_illustration"
+  }
+]

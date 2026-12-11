@@ -1,0 +1,29 @@
+{% load static %}<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0f2934"><title>{% block title %}DoAn2 · Trợ lý máy tính{% endblock %}</title><link rel="stylesheet" href="{% static 'doan2_ui/workspace.6ec1f8a90627.css' %}"><script src="{% static 'doan2_ui/workspace.acbba8239bea.js' %}" defer></script><link rel="stylesheet" href="{% static 'sidebar_clean.css' %}">{% block extra_head %}{% endblock %}</head>
+<body><a class="skip-link" href="#main">Đến nội dung chính</a>{% include 'ui/sprite.html' %}
+<aside class="sidebar" id="sidebar"><a class="brand" href="{% url 'home' %}"><span class="brand-mark">{% include 'ui/icon.html' with name='monitor' %}</span><span>Trợ lý máy tính<small>DOAN2 · HỖ TRỢ THIẾT BỊ</small></span></a>
+<div class="sidebar-scroll"><p class="nav-label">KHÔNG GIAN HỖ TRỢ</p><nav aria-label="Điều hướng chính">
+
+{% if user.is_authenticated %}
+    <a href="{% url 'overview' %}"
+       class="{% if request.resolver_match.url_name == 'overview' %}active{% endif %}">
+        {% include 'ui/icon.html' with name='grid' %}
+        Tổng quan
+    </a>
+{% else %}
+    <a href="{% url 'home' %}"
+       class="{% if request.resolver_match.url_name == 'home' %}active{% endif %}">
+        {% include 'ui/icon.html' with name='grid' %}
+        Tổng quan
+    </a>
+{% endif %}
+
+{% if user.is_authenticated %}<a href="{% url 'chatbot_home' %}" {% if request.resolver_match.url_name == 'chatbot_home' or request.resolver_match.url_name == 'chatbot_new' or request.resolver_match.url_name == 'chat' %}class="active" aria-current="page"{% endif %}>{% include 'ui/icon.html' with name='chat' %}Chatbot AI</a>{% endif %}
+{% if user.is_authenticated %}<a href="{% url 'dashboard' %}" {% if request.resolver_match.url_name == 'dashboard' or item and request.resolver_match.url_name != 'chat' %}class="active" aria-current="page"{% endif %}>{% include 'ui/icon.html' with name='chat' %}Phiên hỗ trợ</a><a href="{% url 'devices' %}" {% if request.resolver_match.url_name == 'devices' or request.resolver_match.url_name == 'device_edit' %}class="active" aria-current="page"{% endif %}>{% include 'ui/icon.html' with name='monitor' %}Thiết bị của tôi</a>{% endif %}
+<a href="{% url 'knowledge' %}" {% if request.resolver_match.url_name == 'knowledge' %}class="active" aria-current="page"{% endif %}>{% include 'ui/icon.html' with name='book' %}Kho kiến thức</a>
+{% if user.is_staff %}<a href="{% url 'system_diagnostics' %}" {% if request.resolver_match.url_name == 'system_diagnostics' or request.resolver_match.url_name == 'diagnostics_history' or request.resolver_match.url_name == 'diagnostics_detail' %}class="active" aria-current="page"{% endif %}>{% include 'ui/icon.html' with name='monitor' %}Kiểm tra máy tính</a><a href="{% url 'admin:index' %}">{% include 'ui/icon.html' with name='tool' %}Quản trị dữ liệu</a>{% endif %}</nav>
+</div>
+<div class="sidebar-bottom">{% if user.is_authenticated %}<span class="avatar">{{ user.username|first|upper }}</span><div><strong>{{ user.username }}</strong><small>Tài khoản cá nhân</small></div><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="icon-button" aria-label="Đăng xuất" title="Đăng xuất">{% include 'ui/icon.html' with name='logout' %}</button></form>{% else %}<a class="button full" href="{% url 'login' %}">Đăng nhập</a>{% endif %}</div></aside><button class="nav-overlay" aria-label="Đóng menu" hidden></button>
+<div class="workspace"><header class="topbar"><div class="topbar-left"><button class="icon-button menu-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Mở menu">{% include 'ui/icon.html' with name='menu' %}</button><span>Hỗ trợ máy tính & laptop</span></div><div class="topbar-actions"><span class="mode-label">{% include 'ui/icon.html' with name='shield' %}{% if chat_mode == 'ollama' %}Hội thoại cấu hình local{% else %}Tra cứu tài liệu{% endif %}</span>{% if user.is_authenticated %}{% if request.resolver_match.url_name != 'chat' and request.resolver_match.url_name != 'chatbot_home' and request.resolver_match.url_name != 'chatbot_new' %}<a class="button compact" href="{% url 'create_incident' %}">{% include 'ui/icon.html' with name='plus' %}Phiên mới</a>{% endif %}{% else %}<a class="button compact" href="{% url 'register' %}">Tạo tài khoản</a>{% endif %}</div></header>
+<main id="main" tabindex="-1">{% for message in messages %}<div class="notice success" role="status">{% include 'ui/icon.html' with name='check' %}{{ message }}</div>{% endfor %}{% block content %}{% endblock %}</main>
+<footer><span>DoAn2 · Trợ lý máy tính</span><span>Hướng dẫn tham khảo · Chưa phân tích ảnh tự động</span></footer></div></body></html>

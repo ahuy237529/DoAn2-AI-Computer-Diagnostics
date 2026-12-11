@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Tổng quan · DoAn2{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'overview.css' %}">
+{% endblock %}
+{% block content %}
+<div class="ov">
+    <header class="ov-heading">
+        <div>
+            <h1>Tổng quan</h1>
+            <p>Xin chào, {{ user.username }}. Hôm nay bạn cần hỗ trợ gì?</p>
+        </div>
+        <a class="button" href="{% url 'chatbot_home' %}">{% include 'ui/icon.html' with name='chat' %} Hỏi trợ lý AI</a>
+    </header>
+    <section class="ov-stats" aria-label="Thống kê cá nhân">
+        <div class="ov-card"><span>Thiết bị của tôi</span><strong>{{ device_count }}</strong></div>
+        <div class="ov-card"><span>Tổng phiên hỗ trợ</span><strong>{{ total }}</strong></div>
+        <div class="ov-card"><span>Đang tìm hiểu</span><strong>{{ open_count }}</strong></div>
+        <div class="ov-card"><span>Đã khắc phục</span><strong>{{ resolved }}</strong></div>
+    </section>
+    <section class="ov-card">
+        <h2>Truy cập nhanh</h2>
+        <div class="ov-actions">
+            <a href="{% url 'chatbot_home' %}">{% include 'ui/icon.html' with name='chat' %}<span>Chatbot AI<small>Hỏi đáp và xử lý sự cố</small></span></a>
+            <a href="{% url 'devices' %}">{% include 'ui/icon.html' with name='monitor' %}<span>Thiết bị<small>Quản lý máy tính của bạn</small></span></a>
+            <a href="{% url 'knowledge' %}">{% include 'ui/icon.html' with name='book' %}<span>Kho kiến thức<small>{{ article_count }} bài đã duyệt</small></span></a>
+            {% if local_staff %}
+            <a href="{% url 'system_diagnostics' %}">{% include 'ui/icon.html' with name='tool' %}<span>Kiểm tra máy tính<small>Đo thông số và phân tích</small></span></a>
+            {% else %}
+            <a href="{% url 'dashboard' %}">{% include 'ui/icon.html' with name='clock' %}<span>Phiên hỗ trợ<small>Theo dõi kết quả</small></span></a>
+            {% endif %}
+        </div>
+    </section>
+    <div class="ov-columns">
+        <section class="ov-card">
+            <div class="ov-section-heading"><h2>Phiên hỗ trợ gần đây</h2><a href="{% url 'dashboard' %}">Xem tất cả</a></div>
+            {% for item in recent %}
+            <a class="ov-record" href="{% url 'incident' item.pk %}">
+                <span><strong>{{ item.title }}</strong><small>{{ item.device.name }} · {{ item.created_at|date:'d/m/Y H:i' }}</small></span>
+                <span class="badge status-{{ item.status }}">{{ item.get_status_display }}</span>
+            </a>
+            {% empty %}
+            <p class="ov-empty">Chưa có phiên hỗ trợ. Bắt đầu bằng cách hỏi trợ lý AI.</p>
+            {% endfor %}
+        </section>
+        <section class="ov-card">
+            <h2>Trạng thái sự cố</h2>
+            {% if total %}
+                {% for entry in breakdown %}
+                <div class="ov-bar-label"><span>{{ entry.label }}</span><strong>{{ entry.count }}</strong></div>
+                <progress class="ov-progress ov-{{ entry.key }}" value="{{ entry.count }}" max="{{ total }}" aria-label="{{ entry.label }}"></progress>
+                {% endfor %}
+            {% else %}
+                <p class="ov-empty">Chưa có dữ liệu thống kê.</p>
+            {% endif %}
+            <p class="ov-muted">Trạng thái do người dùng ghi nhận, không phải độ chính xác AI.</p>
+        </section>
+    </div>
+    {% if local_staff %}
+    <section class="ov-card">
+        <div class="ov-section-heading"><h2>Lần kiểm tra máy tính gần nhất</h2><a href="{% url 'diagnostics_history' %}">Lịch sử</a></div>
+        {% if latest %}
+        <p class="ov-muted">{{ latest.created_at|date:'d/m/Y H:i' }} · {{ latest.get_status_display }} · Dữ liệu đã lưu, không phải đo trực tiếp.</p>
+        <div class="ov-metrics">
+            {% for metric in metrics %}
+            <div><div class="ov-bar-label"><span>{{ metric.label }}</span><strong>{{ metric.value }}%</strong></div><progress class="ov-progress" value="{{ metric.value }}" max="100" aria-label="{{ metric.label }}"></progress></div>
+            {% empty %}<p>Không có chỉ số khả dụng.</p>{% endfor %}
+        </div>
+        <a href="{% url 'diagnostics_detail' latest.pk %}">Xem chi tiết lần kiểm tra</a>
+        {% else %}
+        <p class="ov-empty">Chưa có lần kiểm tra nào.</p><a href="{% url 'system_diagnostics' %}">Bắt đầu kiểm tra</a>
+        {% endif %}
+    </section>
+    {% endif %}
+</div>
+{% endblock %}

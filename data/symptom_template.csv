@@ -1,0 +1,9 @@
+sample_id,scenario_id,text,label,source_type,source_url,review_status
+S001,G001,"Nhấn nút nguồn không thấy đèn hay quạt hoạt động",power,illustrative_self_authored,,pending
+S002,G002,"Máy đã vào Windows nhưng màn hình đen",display,illustrative_self_authored,,pending
+S003,G003,"Windows hiện màn hình xanh kèm stop code",stop_error,illustrative_self_authored,,pending
+S004,G004,"Máy hiện logo rồi lặp lại không vào Windows",boot,illustrative_self_authored,,pending
+S005,G005,"Laptop không tìm thấy mạng Wi-Fi ở nhà",network,illustrative_self_authored,,pending
+S006,G006,"Mở video nhưng loa máy không có tiếng",audio,illustrative_self_authored,,pending
+S007,G007,"Máy chạy chậm và quạt kêu lớn khi mở nhiều ứng dụng",performance,illustrative_self_authored,,pending
+S008,G008,"Windows Update báo lỗi và không hoàn tất cập nhật",update,illustrative_self_authored,,pending

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Phiên hỗ trợ · DoAn2{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'management72.css' %}">{% endblock %}
+{% block content %}
+<div class="m72">
+  <header class="page-heading split">
+    <div><h1>Phiên hỗ trợ</h1><p>Theo dõi sự cố và tiếp tục xử lý.</p></div>
+    <a class="button" href="{% url 'create_incident' %}">{% include 'ui/icon.html' with name='plus' %}Tạo phiên mới</a>
+  </header>
+  <section class="panel">
+    <nav class="m72-tabs" aria-label="Lọc trạng thái">
+      <a class="{% if not status %}selected{% endif %}" href="?q={{ q|urlencode }}">Tất cả <strong>{{ total }}</strong></a>
+      <a class="{% if status == 'open' %}selected{% endif %}" href="?status=open&amp;q={{ q|urlencode }}">Đang tìm hiểu <strong>{{ open_count }}</strong></a>
+      <a class="{% if status == 'resolved' %}selected{% endif %}" href="?status=resolved&amp;q={{ q|urlencode }}">Đã khắc phục <strong>{{ resolved }}</strong></a>
+      <a class="{% if status == 'expert' %}selected{% endif %}" href="?status=expert&amp;q={{ q|urlencode }}">Cần kỹ thuật viên <strong>{{ expert_count }}</strong></a>
+    </nav>
+    <form method="get" class="m72-filter">
+      <div><label for="session-q">Tìm phiên hỗ trợ</label><input type="search" id="session-q" name="q" value="{{ q }}" placeholder="Tên sự cố, thiết bị…" maxlength="150"></div>
+      <input type="hidden" name="status" value="{{ status }}">
+      <button class="button secondary">Tìm kiếm</button>
+      {% if q or status %}<a href="{% url 'dashboard' %}">Bỏ lọc</a>{% endif %}
+    </form>
+    <p class="muted">{{ result_count }} kết quả</p>
+    <div class="m72-records">
+      {% for item in incidents %}
+      <article class="m72-record">
+        <div class="m72-record-text"><h2><a href="{% url 'incident' item.pk %}">{{ item.title }}</a></h2><p>{{ item.device }} · {{ item.created_at|date:'d/m/Y H:i' }}</p><span class="badge status-{{ item.status }}">{{ item.get_status_display }}</span></div>
+        <div class="m72-actions">
+          {% if not item.danger %}<a class="button compact" href="{% url 'chat' item.pk %}">Tiếp tục chat</a>{% endif %}
+          <a class="button secondary compact" href="{% url 'incident' item.pk %}">Chi tiết</a>
+        </div>
+      </article>
+      {% empty %}<div class="empty"><h2>Chưa có phiên phù hợp</h2>{% if q or status %}<a href="{% url 'dashboard' %}">Xem tất cả phiên</a>{% elif device_count %}<a class="button" href="{% url 'create_incident' %}">Tạo phiên đầu tiên</a>{% else %}<a class="button" href="{% url 'devices' %}?next=incident">Thêm thiết bị</a>{% endif %}</div>{% endfor %}
+    </div>
+    {% include 'ui/pagination.html' with page=incidents %}
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,56 @@
+.guided-active {
+    border-top: 5px solid #17695a
+}
+
+.guided-options {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap
+}
+
+.guided-options button {
+    white-space: normal;
+    text-align: left
+}
+
+.hypotheses {
+    background: #f0f5e8;
+    padding: 18px 20px;
+    border-radius: 10px;
+    margin: 22px 0
+}
+
+.hypotheses h3 {
+    margin-top: 0
+}
+
+.hypotheses ul {
+    padding-left: 22px
+}
+
+.instruction {
+    font-size: 19px;
+    line-height: 1.8
+}
+
+.danger-button {
+    background: #904029
+}
+
+aside ol {
+    padding-left: 22px
+}
+
+aside li {
+    margin-bottom: 18px
+}
+
+aside li p {
+    margin: 6px 0
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #dce6e1;
+    margin: 24px 0
+}

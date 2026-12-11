@@ -1,0 +1,88 @@
+{% extends 'base.html' %}{% load static %}
+{% block title %}Kiểm tra máy tính · DoAn2{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'diagnostics73.css' %}">{% endblock %}
+{% block content %}
+<section class="sd d73">
+<header class="sd-header">
+<div>
+<h1>Kiểm tra máy tính</h1>
+<p>Đọc thông số máy đang chạy Django, không thay đổi cấu hình.</p>
+</div>
+{% if not history_record %}<form method="post">{% csrf_token %}<button class="button secondary" type="submit">{% if snapshot %}Kiểm tra lại{% else %}Bắt đầu kiểm tra{% endif %}</button> <button class="button" type="submit" name="action" value="analyze">Phân tích bằng AI</button>
+</form>{% endif %}</header>
+<nav class="d73-nav" aria-label="Kiểm tra máy tính">
+<a class="button secondary compact" href="{% url 'diagnostics_history' %}">Lịch sử kiểm tra</a>{% if history_record %}<a class="button secondary compact" href="{% url 'system_diagnostics' %}">Kiểm tra mới</a>{% endif %}</nav>
+{% if saved_record %}<p>Đã lưu lịch sử. <a href="{% url 'diagnostics_detail' saved_record.pk %}">Xem bản ghi #{{ saved_record.pk }}</a>
+</p>{% endif %}
+{% if save_error %}<p class="sd-alert" role="alert">{{ save_error }}</p>{% endif %}
+{% if history_record %}<p class="sd-muted">Bản ghi #{{ history_record.pk }} · {{ history_record.get_status_display }} · {{ history_record.created_at|date:"d/m/Y H:i:s" }}. Đây là dữ liệu lịch sử, không phải phép đo hiện tại.</p>{% endif %}
+{% if error %}<p class="sd-alert" role="alert">{{ error }}</p>{% endif %}
+{% if snapshot %}
+<p class="sd-muted">Thời điểm đo (UTC): {{ snapshot.captured_at }} · {{ snapshot.os.system }} {{ snapshot.os.release }} · {{ snapshot.os.architecture }}</p>
+<div class="sd-grid">{% for metric in metrics %}<article class="sd-card">
+<h2>{{ metric.label }}</h2>{% if metric.available %}<strong class="sd-value">{{ metric.percent|floatformat:1 }}%</strong>
+<progress class="{% if metric.warning %}sd-warning{% endif %}" max="100" value="{{ metric.percent|floatformat:'1u' }}" aria-label="{{ metric.label }}">
+</progress>
+<small>{% if metric.warning %}Vượt ngưỡng cảnh báo{% else %}Chưa vượt ngưỡng{% endif %}</small>{% else %}<p>Không có dữ liệu</p>{% endif %}</article>{% endfor %}</div>
+{% if ai_result %}<article class="sd-card">
+<h2>Phân tích bằng AI</h2>
+<p class="sd-muted">Ollama · {{ ai_result.model }} · Kết quả tham khảo, không phải chẩn đoán xác định.</p>
+<p>{{ ai_result.summary }}</p>
+<h3>Hướng xử lý đề xuất</h3>
+<ul>{% for step in ai_result.advice %}<li>{{ step }}</li>{% empty %}<li>Chưa có đề xuất cụ thể; hãy đo lại.</li>{% endfor %}</ul>
+</article>{% endif %}
+{% if ai_error %}<article class="sd-card">
+<h2>Hướng dẫn dự phòng theo quy tắc (không phải AI)</h2>
+<p class="sd-alert" role="alert">{{ ai_error }}</p>
+<ul>{% for step in fallback_advice %}<li>{{ step }}</li>{% endfor %}</ul>
+</article>{% endif %}
+<div class="sd-details">
+<article class="sd-card">
+<details>
+<summary>Thông tin hệ thống</summary>
+<dl>
+<dt>CPU</dt>
+<dd>{{ snapshot.cpu.physical_cores|default_if_none:'Không rõ' }} nhân / {{ snapshot.cpu.logical_cores|default_if_none:'Không rõ' }} luồng</dd>
+<dt>RAM khả dụng</dt>
+<dd>{{ ram_available|floatformat:2 }} / {{ ram_gb|floatformat:2 }} GiB</dd>
+<dt>Ổ {{ snapshot.disk.path }}</dt>
+<dd>{{ disk_free|floatformat:2 }} GiB trống</dd>
+<dt>Thời gian hoạt động</dt>
+<dd>{{ uptime_hours|floatformat:1 }} giờ</dd>
+</dl>
+</details>
+</article>
+<article class="sd-card">
+<h2>Nhận xét theo quy tắc</h2>{% for finding in findings %}<p class="sd-alert">{{ finding.message }}</p>{% empty %}<p>Chưa phát hiện chỉ số vượt ngưỡng tại thời điểm đo.</p>{% endfor %}<p class="sd-muted">Một lần đo không đủ để kết luận hỏng linh kiện.</p>
+</article>
+</div>
+{% if not history_record %}<article class="sd-card">
+<details>
+<summary>Tiến trình chiếm RAM nhiều nhất</summary>
+<div class="sd-table">
+<table>
+<thead>
+<tr>
+<th>Tiến trình</th>
+<th>RAM (MiB)</th>
+</tr>
+</thead>
+<tbody>{% for process in processes %}<tr>
+<td>{{ process.name|default:'Không rõ' }}</td>
+<td>{{ process.mb|floatformat:1 }}</td>
+</tr>{% empty %}<tr>
+<td colspan="2">Không có dữ liệu</td>
+</tr>{% endfor %}</tbody>
+</table>
+</div>
+</details>
+</article>{% endif %}
+{% else %}<article class="sd-card">
+<h2>Sẵn sàng kiểm tra</h2>
+<p>Nhấn Bắt đầu kiểm tra để lấy thông số CPU, RAM, ổ đĩa và pin.</p>
+</article>{% endif %}
+<details class="d73-privacy">
+<summary>Quyền riêng tư và phạm vi kiểm tra</summary>
+<p class="sd-muted">Chỉ dành cho quản trị viên trên localhost. Nút Phân tích bằng AI đo lại thông số và gửi riêng tỷ lệ sử dụng CPU, RAM, ổ đĩa và pin cùng cảnh báo sang Ollama local. Lịch sử không lưu tên tiến trình hoặc thống kê mạng.</p>
+</details>
+</section>{% endblock %}

@@ -1,0 +1,315 @@
+{
+    "scope": "development_only",
+    "evaluation": "two_fold_grouped_demo",
+    "sample_count": 400,
+    "labels": [
+        "power",
+        "display",
+        "stop_error",
+        "boot",
+        "network",
+        "audio",
+        "performance",
+        "update"
+    ],
+    "results": {
+        "Logistic Regression": {
+            "accuracy": 0.8025,
+            "macro_f1": 0.8001577576583996,
+            "classification_report": {
+                "power": {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.96,
+                    "f1-score": 0.9056603773584906,
+                    "support": 50.0
+                },
+                "display": {
+                    "precision": 0.75,
+                    "recall": 0.72,
+                    "f1-score": 0.7346938775510204,
+                    "support": 50.0
+                },
+                "stop_error": {
+                    "precision": 0.7592592592592593,
+                    "recall": 0.82,
+                    "f1-score": 0.7884615384615384,
+                    "support": 50.0
+                },
+                "boot": {
+                    "precision": 0.6744186046511628,
+                    "recall": 0.58,
+                    "f1-score": 0.6236559139784946,
+                    "support": 50.0
+                },
+                "network": {
+                    "precision": 0.7843137254901961,
+                    "recall": 0.8,
+                    "f1-score": 0.7920792079207921,
+                    "support": 50.0
+                },
+                "audio": {
+                    "precision": 0.9130434782608695,
+                    "recall": 0.84,
+                    "f1-score": 0.875,
+                    "support": 50.0
+                },
+                "performance": {
+                    "precision": 0.8333333333333334,
+                    "recall": 0.8,
+                    "f1-score": 0.8163265306122449,
+                    "support": 50.0
+                },
+                "update": {
+                    "precision": 0.8333333333333334,
+                    "recall": 0.9,
+                    "f1-score": 0.8653846153846154,
+                    "support": 50.0
+                },
+                "accuracy": 0.8025,
+                "macro avg": {
+                    "precision": 0.8006055739338764,
+                    "recall": 0.8025,
+                    "f1-score": 0.8001577576583996,
+                    "support": 400.0
+                },
+                "weighted avg": {
+                    "precision": 0.8006055739338765,
+                    "recall": 0.8025,
+                    "f1-score": 0.8001577576583996,
+                    "support": 400.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    48,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    2,
+                    36,
+                    2,
+                    3,
+                    0,
+                    3,
+                    1,
+                    3
+                ],
+                [
+                    0,
+                    1,
+                    41,
+                    4,
+                    0,
+                    0,
+                    3,
+                    1
+                ],
+                [
+                    0,
+                    7,
+                    7,
+                    29,
+                    4,
+                    0,
+                    1,
+                    2
+                ],
+                [
+                    5,
+                    0,
+                    0,
+                    3,
+                    40,
+                    0,
+                    1,
+                    1
+                ],
+                [
+                    0,
+                    2,
+                    1,
+                    0,
+                    3,
+                    42,
+                    1,
+                    1
+                ],
+                [
+                    1,
+                    2,
+                    3,
+                    1,
+                    1,
+                    1,
+                    40,
+                    1
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    3,
+                    1,
+                    0,
+                    1,
+                    45
+                ]
+            ]
+        },
+        "Linear SVM": {
+            "accuracy": 0.8175,
+            "macro_f1": 0.8135955203005627,
+            "classification_report": {
+                "power": {
+                    "precision": 0.8421052631578947,
+                    "recall": 0.96,
+                    "f1-score": 0.897196261682243,
+                    "support": 50.0
+                },
+                "display": {
+                    "precision": 0.7450980392156863,
+                    "recall": 0.76,
+                    "f1-score": 0.7524752475247525,
+                    "support": 50.0
+                },
+                "stop_error": {
+                    "precision": 0.7735849056603774,
+                    "recall": 0.82,
+                    "f1-score": 0.7961165048543689,
+                    "support": 50.0
+                },
+                "boot": {
+                    "precision": 0.7777777777777778,
+                    "recall": 0.56,
+                    "f1-score": 0.6511627906976745,
+                    "support": 50.0
+                },
+                "network": {
+                    "precision": 0.82,
+                    "recall": 0.82,
+                    "f1-score": 0.82,
+                    "support": 50.0
+                },
+                "audio": {
+                    "precision": 0.9148936170212766,
+                    "recall": 0.86,
+                    "f1-score": 0.8865979381443299,
+                    "support": 50.0
+                },
+                "performance": {
+                    "precision": 0.8333333333333334,
+                    "recall": 0.8,
+                    "f1-score": 0.8163265306122449,
+                    "support": 50.0
+                },
+                "update": {
+                    "precision": 0.8275862068965517,
+                    "recall": 0.96,
+                    "f1-score": 0.8888888888888888,
+                    "support": 50.0
+                },
+                "accuracy": 0.8175,
+                "macro avg": {
+                    "precision": 0.8167973928828622,
+                    "recall": 0.8174999999999999,
+                    "f1-score": 0.8135955203005627,
+                    "support": 400.0
+                },
+                "weighted avg": {
+                    "precision": 0.8167973928828621,
+                    "recall": 0.8175,
+                    "f1-score": 0.8135955203005628,
+                    "support": 400.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    48,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    2,
+                    38,
+                    1,
+                    2,
+                    0,
+                    3,
+                    1,
+                    3
+                ],
+                [
+                    0,
+                    2,
+                    41,
+                    3,
+                    0,
+                    0,
+                    3,
+                    1
+                ],
+                [
+                    1,
+                    7,
+                    7,
+                    28,
+                    3,
+                    0,
+                    1,
+                    3
+                ],
+                [
+                    5,
+                    0,
+                    0,
+                    2,
+                    41,
+                    1,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    2,
+                    43,
+                    1,
+                    1
+                ],
+                [
+                    1,
+                    3,
+                    3,
+                    0,
+                    1,
+                    0,
+                    40,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    48
+                ]
+            ]
+        }
+    }
+}

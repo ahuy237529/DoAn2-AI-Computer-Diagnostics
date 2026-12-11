@@ -1,0 +1,55 @@
+/* Scroll only the navigation; keep account accessible. */
+.sidebar {
+    box-sizing: border-box;
+    min-height: 0;
+    overflow: hidden;
+    padding-top: 22px;
+    padding-bottom: 12px;
+    gap: 12px
+}
+
+.sidebar>.brand,
+.sidebar>.sidebar-bottom {
+    flex: 0 0 auto;
+    margin: 0
+}
+
+.sidebar-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #496773 transparent
+}
+
+.sidebar-scroll .nav-label {
+    margin: 12px 6px
+}
+
+.sidebar .sidebar-bottom {
+    padding: 12px 4px 0;
+    background: var(--nav);
+    min-width: 0
+}
+
+.sidebar-bottom .icon-button {
+    min-width: 40px;
+    min-height: 40px
+}
+
+@media(max-height:480px) {
+    .sidebar {
+        padding-top: 8px;
+        gap: 5px
+    }
+
+    .sidebar>.brand {
+        padding: 0
+    }
+
+    .sidebar-bottom small {
+        display: none
+    }
+}

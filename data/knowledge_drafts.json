@@ -1,0 +1,74 @@
+[
+  {
+    "category": "Nguồn",
+    "title": "[B2] Ghi nhận máy không có dấu hiệu lên nguồn",
+    "summary": "Áp dụng khi nhấn nguồn mà không có đèn/quạt. Tài liệu Dell cần đối chiếu đúng model; không áp dụng thao tác đặc thù cho mọi hãng.",
+    "questions": "Đèn nguồn hoặc quạt có hoạt động không?\nĐèn sạc có sáng không?\nThiết bị và bộ sạc có dấu hiệu hư hại không?",
+    "steps": "Ghi lại trạng thái đèn, quạt và model bộ sạc.\nQuan sát dây và đầu cắm từ bên ngoài, không tháo máy.\nNếu không rõ tình trạng hoặc có dấu hiệu hư hại, liên hệ kỹ thuật viên.\nDừng sử dụng khi thấy khói, pin phồng hoặc mùi cháy.",
+    "source_url": "https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/fix-common-issues/no-power",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Hiển thị",
+    "title": "[B2] Ghi nhận màn hình đen sau khi vào Windows",
+    "summary": "Chỉ dùng khi đã có bằng chứng Windows hoạt động; chưa xác định lỗi linh kiện.",
+    "questions": "Màn hình đen xuất hiện trước hay sau đăng nhập?\nCó con trỏ hoặc âm thanh không?\nMàn hình ngoài có hoạt động không?",
+    "steps": "Ghi lại giai đoạn mất hình và chụp ảnh.\nNếu dùng màn hình ngoài, kiểm tra nguồn màn hình và đầu vào đang chọn.\nGhi nhận kết quả để đối chiếu tài liệu; nếu vẫn không rõ, nhờ kỹ thuật viên.",
+    "source_url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Màn hình dừng / mã lỗi",
+    "title": "[B2] Ghi nhận màn hình dừng và mã lỗi Windows",
+    "summary": "Mã dừng giúp định hướng tra cứu, không đủ để kết luận linh kiện hỏng.",
+    "questions": "Mã dừng chính xác là gì?\nLỗi có lặp lại không?\nCó thay đổi gần đây không?",
+    "steps": "Chụp toàn bộ thông báo và mã dừng.\nGhi tác vụ đang thực hiện khi lỗi xuất hiện.\nNếu vào lại Windows được, sao lưu công việc quan trọng.\nNếu lỗi lặp lại, cung cấp mã lỗi cho kỹ thuật viên.",
+    "source_url": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/troubleshooting-windows-unexpected-restarts-and-stop-code-errors",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Khởi động",
+    "title": "[B2] Ghi nhận máy có nguồn nhưng chưa vào Windows",
+    "summary": "Thu thập thông tin ban đầu. Tài liệu nguồn chứa phần nâng cao dành cho người có chuyên môn.",
+    "questions": "Máy dừng trước hay sau logo?\nCó mã lỗi hay dòng đang cập nhật không?\nDữ liệu đã sao lưu chưa?",
+    "steps": "Ghi lại màn hình cuối cùng hiển thị.\nChép nguyên văn thông báo thay vì đoán ổ cứng hỏng.\nNhờ kỹ thuật viên khi không vào được Windows; không tự định dạng hoặc thay đổi phân vùng.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/windows-boot-issues-troubleshooting",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Mạng",
+    "title": "[B2] Kiểm tra thông tin kết nối Wi-Fi ban đầu",
+    "summary": "Áp dụng khi vấn đề chính là kết nối Wi-Fi trên Windows.",
+    "questions": "Không thấy mạng hay thấy mạng nhưng không có Internet?\nThiết bị khác có kết nối được không?\nChế độ máy bay có đang bật không?",
+    "steps": "Ghi trạng thái kết nối và thông báo.\nKiểm tra Wi-Fi đang bật và trạng thái chế độ máy bay.\nSo sánh với một thiết bị khác ở cùng mạng nếu có.\nGhi kết quả trước khi chọn hướng dẫn chuyên sâu theo nguồn.",
+    "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Âm thanh",
+    "title": "[B2] Kiểm tra đầu ra âm thanh đang sử dụng",
+    "summary": "Áp dụng cho sự cố phát âm thanh trên Windows, không áp dụng cho lỗi micro.",
+    "questions": "Tất cả ứng dụng đều mất tiếng hay chỉ một ứng dụng?\nĐang dùng loa, tai nghe hay HDMI?\nThiết bị đầu ra đang chọn là gì?",
+    "steps": "Kiểm tra âm lượng và trạng thái tắt tiếng.\nXem thiết bị đầu ra trong cài đặt âm thanh.\nThử nội dung khác để phân biệt lỗi của một ứng dụng.\nGhi kết quả; chưa tháo thiết bị hoặc cài driver không rõ nguồn.",
+    "source_url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Hiệu năng / nhiệt độ",
+    "title": "[B2] Thu thập thông tin khi Windows phản hồi chậm",
+    "summary": "Áp dụng khi máy vẫn vào Windows và vấn đề chính là tốc độ. Nhiệt bất thường cần tài liệu hãng riêng.",
+    "questions": "Máy chậm ngay sau đăng nhập hay khi mở ứng dụng?\nỔ hệ thống còn bao nhiêu dung lượng?\nCó nóng bất thường hoặc tự tắt không?",
+    "steps": "Lưu công việc rồi ghi các ứng dụng đang mở.\nQuan sát mức dùng CPU và bộ nhớ trong Task Manager, không kết thúc tiến trình chưa hiểu.\nKiểm tra dung lượng còn trống trong Settings.\nGhi số liệu trước khi chọn cách xử lý tiếp; nếu nóng bất thường, dừng tải nặng và nhờ kiểm tra.",
+    "source_url": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows",
+    "reviewed_on": "2026-11-16"
+  },
+  {
+    "category": "Cập nhật",
+    "title": "[B2] Ghi nhận lỗi Windows Update trước khi xử lý",
+    "summary": "Áp dụng khi thông báo trực tiếp thuộc Windows Update; phân biệt với lỗi ứng dụng sau cập nhật.",
+    "questions": "Lỗi xảy ra khi tải, cài hay khởi động lại?\nMã lỗi và tên bản cập nhật là gì?\nKết nối Internet có hoạt động không?",
+    "steps": "Ghi nguyên văn mã lỗi và tên bản cập nhật.\nKiểm tra kết nối Internet và dung lượng ổ hệ thống.\nĐọc trạng thái yêu cầu khởi động lại, lưu công việc trước khi thực hiện.\nKhông cưỡng bức tắt máy đang cài cập nhật; nếu tiến trình bất thường, hỏi hỗ trợ theo mã lỗi.",
+    "source_url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows",
+    "reviewed_on": "2026-11-16"
+  }
+]

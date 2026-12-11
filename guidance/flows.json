@@ -1,0 +1,869 @@
+{
+  "black_screen": {
+    "title": "Màn hình đen sau khi vào Windows",
+    "category": "Hiển thị",
+    "scope": "Chọn khi Windows vẫn có âm thanh hoặc đã đăng nhập; không dùng cho máy chưa có dấu hiệu lên nguồn.",
+    "source": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Khởi tạo lại hiển thị",
+        "body": "Nhấn Windows + Ctrl + Shift + B một lần. Chờ xem hình có trở lại; có thể nghe tiếng bíp.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "security"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Trục trặc trình điều khiển hiển thị hoặc phiên làm việc."
+        ],
+        "kind": "action"
+      },
+      "security": {
+        "title": "Mở được màn hình bảo mật không?",
+        "body": "Nhấn Ctrl + Alt + Delete. Bạn có thấy menu không?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Có",
+            "next": "explorer"
+          },
+          {
+            "value": "1",
+            "label": "Không",
+            "next": "display_mode"
+          },
+          {
+            "value": "2",
+            "label": "Không rõ",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Nếu có menu: Windows còn đáp ứng; cần kiểm tra giao diện desktop."
+        ],
+        "kind": "question"
+      },
+      "explorer": {
+        "title": "Khởi động lại giao diện desktop",
+        "body": "Mở Task Manager. Tìm Windows Explorer → Restart. Nếu không có: Run new task → nhập explorer.exe → Enter.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "display_mode"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Tiến trình desktop có thể bị treo."
+        ],
+        "kind": "action"
+      },
+      "display_mode": {
+        "title": "Kiểm tra chế độ xuất hình",
+        "body": "Nếu đang dùng màn hình ngoài: kiểm tra nguồn, cáp và đúng đầu vào. Nhấn Windows + P, nhấn P rồi Enter một lần để đổi chế độ; nếu không tự tin, chọn không thực hiện.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Có thể chọn nhầm đầu ra hoặc có vấn đề đường hiển thị."
+        ],
+        "kind": "action"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "wifi": {
+    "title": "Wi-Fi không kết nối hoặc không có Internet",
+    "category": "Mạng",
+    "scope": "Dành cho kết nối Wi-Fi trong Windows 11.",
+    "source": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Bật Wi-Fi, kiểm tra chế độ máy bay",
+        "body": "Mở Settings → Network & Internet. Bật Wi-Fi và tắt Airplane mode nếu đang bật. Chọn đúng mạng và kết nối.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "other"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Wi-Fi tắt hoặc chế độ máy bay có thể ngăn kết nối."
+        ],
+        "kind": "action"
+      },
+      "other": {
+        "title": "Thiết bị khác cùng mạng có Internet không?",
+        "body": "Dùng điện thoại hoặc máy khác để thử một trang web trên cùng Wi-Fi.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Có",
+            "next": "local"
+          },
+          {
+            "value": "1",
+            "label": "Cũng không có Internet",
+            "next": "router"
+          },
+          {
+            "value": "2",
+            "label": "Không có thiết bị để thử",
+            "next": "local"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "router": {
+        "title": "Kiểm tra kết nối chung",
+        "body": "Chưa đủ căn cứ lỗi riêng laptop. Kiểm tra đèn/cáp router từ bên ngoài và liên hệ người quản lý mạng hoặc nhà cung cấp. Không reset router về mặc định.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã có Internet trở lại",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Chưa được / không quản lý mạng",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Router, đường truyền hoặc dịch vụ mạng có thể liên quan."
+        ],
+        "kind": "action"
+      },
+      "local": {
+        "title": "Chạy trình khắc phục mạng",
+        "body": "Trên Windows 11, mở Get Help và chạy Network and Internet troubleshooter. Làm theo chỉ dẫn phù hợp, ghi lại thông báo.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Nếu chỉ máy này lỗi, cần kiểm tra cấu hình hoặc bộ điều hợp."
+        ],
+        "kind": "action"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "audio": {
+    "title": "Loa hoặc tai nghe không có âm thanh",
+    "category": "Âm thanh",
+    "scope": "Kiểm tra phát âm thanh, không áp dụng cho micro.",
+    "source": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Chọn đúng thiết bị phát",
+        "body": "Settings → System → Sound → Output: chọn loa/tai nghe đang sử dụng. Bỏ mute và tăng âm lượng vừa phải, rồi phát thử.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "scope"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Có thể đang chọn HDMI hoặc đầu ra khác."
+        ],
+        "kind": "action"
+      },
+      "scope": {
+        "title": "Ứng dụng khác có tiếng không?",
+        "body": "Thử một nội dung khác và một ứng dụng khác.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Có, chỉ một ứng dụng mất tiếng",
+            "next": "app"
+          },
+          {
+            "value": "1",
+            "label": "Tất cả đều không có tiếng",
+            "next": "troubleshooter"
+          },
+          {
+            "value": "2",
+            "label": "Không rõ",
+            "next": "expert"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "app": {
+        "title": "Kiểm tra âm lượng ứng dụng",
+        "body": "Mở Sound → Volume mixer. Bỏ mute, kiểm tra âm lượng và đầu ra của ứng dụng đang lỗi.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "troubleshooter"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Lỗi có thể nằm ở thiết lập riêng ứng dụng."
+        ],
+        "kind": "action"
+      },
+      "troubleshooter": {
+        "title": "Chạy kiểm tra âm thanh",
+        "body": "Settings → System → Troubleshoot → Other troubleshooters → Audio → Run. Ghi lại kết quả.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Nếu nhiều ứng dụng đều lỗi, cần kiểm tra hệ thống hoặc thiết bị."
+        ],
+        "kind": "action"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "power": {
+    "title": "Bấm nguồn nhưng không có đèn hoặc quạt",
+    "category": "Nguồn",
+    "scope": "Chỉ kiểm tra bên ngoài. Các thao tác đặc thù trong nguồn Dell cần đúng model, không tự áp dụng cho Acer hoặc hãng khác.",
+    "source": "https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/fix-common-issues/no-power",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Có dấu hiệu máy đã lên nguồn không?",
+        "body": "Quan sát đèn nguồn và tiếng quạt.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Có đèn hoặc quạt",
+            "next": "wrong"
+          },
+          {
+            "value": "1",
+            "label": "Không có",
+            "next": "outlet"
+          },
+          {
+            "value": "2",
+            "label": "Không xác định",
+            "next": "expert"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "wrong": {
+        "title": "Đổi tình huống kiểm tra",
+        "body": "Có đèn/quạt thì cần phân biệt lỗi hiển thị và khởi động. Chọn lại tình huống phù hợp, chưa kết luận lỗi nguồn.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "open"
+      },
+      "outlet": {
+        "title": "Kiểm tra ổ cắm và dây nguồn",
+        "body": "Nếu dây/bộ sạc nguyên vẹn và khô ráo, kiểm tra đầu cắm bên ngoài, dùng đúng bộ sạc hãng khuyến nghị và thử ổ cắm đang hoạt động. Không mở bộ nguồn hoặc tháo pin trong.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Ổ cắm, dây hoặc bộ sạc có thể liên quan; chưa xác định linh kiện."
+        ],
+        "kind": "action"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "boot": {
+    "title": "Có nguồn nhưng không vào Windows",
+    "category": "Khởi động",
+    "scope": "Không áp dụng khi đang cài cập nhật hoặc có mã dừng; chọn đúng tình huống đó trước.",
+    "source": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Máy đang hiển thị gì?",
+        "body": "Đọc nguyên văn thông báo.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đang ở màn hình Recovery / Automatic Repair",
+            "next": "ready"
+          },
+          {
+            "value": "1",
+            "label": "No bootable device hoặc Boot device not found",
+            "next": "device"
+          },
+          {
+            "value": "2",
+            "label": "Mắc ở logo / không rõ",
+            "next": "expert"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "device": {
+        "title": "Cần kiểm tra thiết bị khởi động",
+        "body": "Không tìm thấy thiết bị khởi động chưa chứng minh ổ đã hỏng. Không format hoặc thay phân vùng. Cần kiểm tra chuyên môn để bảo vệ dữ liệu.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      },
+      "ready": {
+        "title": "Có thể thực hiện công cụ khôi phục không?",
+        "body": "Chỉ tiếp tục nếu đã có bản sao dữ liệu quan trọng hoặc hiểu ảnh hưởng, và có khóa BitLocker nếu được yêu cầu. Nếu chưa chắc, dừng.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã chuẩn bị và muốn tiếp tục",
+            "next": "repair"
+          },
+          {
+            "value": "1",
+            "label": "Chưa chuẩn bị / không có khóa",
+            "next": "expert"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "repair": {
+        "title": "Thử Startup Repair",
+        "body": "Trong Windows Recovery: Troubleshoot → Advanced options → Startup Repair. Công cụ có thể thay đổi tệp/cấu hình khởi động; làm theo hướng dẫn và chờ hoàn tất. Không chọn Reset this PC.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Tệp hoặc cấu hình khởi động có thể liên quan."
+        ],
+        "kind": "action"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "stop_error": {
+    "title": "Windows hiện mã dừng rồi khởi động lại",
+    "category": "Màn hình dừng / mã lỗi",
+    "scope": "Dùng khi có thông báo dừng hoặc stop code, không dựa riêng màu màn hình.",
+    "source": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/troubleshooting-windows-unexpected-restarts-and-stop-code-errors",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Máy có vào lại Windows không?",
+        "body": "Chụp mã dừng và ghi vào nhật ký của phiên; ví dụ MEMORY_MANAGEMENT. Mã đó chưa xác định linh kiện.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Có",
+            "next": "repeat"
+          },
+          {
+            "value": "1",
+            "label": "Không / khởi động lặp",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Phần mềm, trình điều khiển hoặc phần cứng đều có thể gây mã dừng."
+        ],
+        "kind": "question"
+      },
+      "repeat": {
+        "title": "Lỗi có tái diễn không?",
+        "body": "Sao lưu dữ liệu quan trọng khi vào Windows được.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Chỉ một lần, đang sử dụng ổn",
+            "next": "monitor"
+          },
+          {
+            "value": "1",
+            "label": "Lặp lại hoặc cùng mã dừng",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Chưa biết",
+            "next": "monitor"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "monitor": {
+        "title": "Theo dõi sau lần khởi động lại",
+        "body": "Tiếp tục quan sát, ghi tác vụ gây lỗi; không chạy công cụ sửa không rõ nguồn. Nếu lặp lại, chuyển chuyên môn.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đang ổn, ghi nhận theo dõi",
+            "next": "watch"
+          },
+          {
+            "value": "1",
+            "label": "Lỗi xuất hiện lại",
+            "next": "expert"
+          }
+        ],
+        "causes": [],
+        "kind": "action"
+      },
+      "watch": {
+        "title": "Đang theo dõi, chưa kết luận đã sửa",
+        "body": "Đã lưu tình trạng ổn tạm thời; trạng thái phiên vẫn đang tìm hiểu.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "open"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "performance": {
+    "title": "Windows chạy chậm khi mở ứng dụng",
+    "category": "Hiệu năng / nhiệt độ",
+    "scope": "Luồng này dành cho máy chậm; nóng bất thường hoặc tự tắt cần kiểm tra chuyên môn.",
+    "source": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Có nóng bất thường hoặc tự tắt không?",
+        "body": "Không tiếp tục thử tải nặng nếu máy quá nóng.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Có / không chắc",
+            "next": "expert"
+          },
+          {
+            "value": "1",
+            "label": "Không, chủ yếu máy chậm",
+            "next": "apps"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "apps": {
+        "title": "Giảm ứng dụng đang dùng",
+        "body": "Lưu công việc. Đóng ứng dụng và tab không cần qua nút đóng thông thường, thử lại tác vụ.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "task"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Nhiều ứng dụng có thể chiếm tài nguyên."
+        ],
+        "kind": "action"
+      },
+      "task": {
+        "title": "Quan sát tài nguyên",
+        "body": "Ctrl + Shift + Esc → Task Manager → Processes. Ghi ứng dụng dùng nhiều CPU/Memory/Disk. Không tắt tiến trình hệ thống chưa hiểu.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Chậm chủ yếu lúc đăng nhập",
+            "next": "startup"
+          },
+          {
+            "value": "1",
+            "label": "Chậm liên tục / chưa rõ",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Cần kiểm tra tài nguyên trước khi quyết định nâng cấp."
+        ],
+        "kind": "action"
+      },
+      "startup": {
+        "title": "Giảm ứng dụng khởi động cùng máy",
+        "body": "Task Manager → Startup apps: chỉ Disable ứng dụng không thiết yếu mà bạn nhận biết. Lưu công việc, khởi động lại và kiểm tra. Không tắt công cụ bảo mật hoặc thành phần chưa hiểu.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Ứng dụng khởi động nền có thể làm chậm đăng nhập."
+        ],
+        "kind": "action"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  },
+  "update": {
+    "title": "Windows Update tải hoặc cài không thành công",
+    "category": "Cập nhật",
+    "scope": "Dành cho trạng thái trực tiếp trong Windows Update.",
+    "source": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows",
+    "start": "start",
+    "nodes": {
+      "start": {
+        "title": "Windows Update đang báo gì?",
+        "body": "Đọc trạng thái trong Settings → Windows Update.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Cần khởi động lại",
+            "next": "restart"
+          },
+          {
+            "value": "1",
+            "label": "Báo tải/cài thất bại",
+            "next": "troubleshooter"
+          },
+          {
+            "value": "2",
+            "label": "Đang cài / tiến trình chưa rõ",
+            "next": "wait"
+          }
+        ],
+        "causes": [],
+        "kind": "question"
+      },
+      "restart": {
+        "title": "Hoàn tất cập nhật đang chờ",
+        "body": "Lưu công việc, bảo đảm nguồn ổn định rồi chọn Restart trong Windows Update. Chờ hoàn tất, không cưỡng bức tắt máy.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Yêu cầu khởi động lại có thể là trạng thái bình thường."
+        ],
+        "kind": "action"
+      },
+      "troubleshooter": {
+        "title": "Chạy Windows Update troubleshooter",
+        "body": "Sao lưu dữ liệu quan trọng. Ghi mã lỗi, kiểm tra Internet và dung lượng trống. Mở Get Help → Windows Update troubleshooter, làm theo chỉ dẫn phù hợp.",
+        "options": [
+          {
+            "value": "0",
+            "label": "Đã khắc phục",
+            "next": "resolved"
+          },
+          {
+            "value": "1",
+            "label": "Đã thử, vẫn lỗi",
+            "next": "expert"
+          },
+          {
+            "value": "2",
+            "label": "Không thực hiện được / không chắc",
+            "next": "expert"
+          }
+        ],
+        "causes": [
+          "Kết nối, dung lượng hoặc thành phần cập nhật có thể liên quan."
+        ],
+        "kind": "action"
+      },
+      "wait": {
+        "title": "Cần xác minh trạng thái tiến trình",
+        "body": "Không tự tắt nguồn hoặc xóa bộ nhớ cập nhật khi chưa rõ. Ghi thời gian, trạng thái/mã lỗi để nhờ kiểm tra; chưa đánh dấu đã khắc phục.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "open"
+      },
+      "resolved": {
+        "title": "Bạn xác nhận đã khắc phục",
+        "body": "Đã lưu kết quả. Nếu lỗi tái diễn, cung cấp lịch sử này cho kỹ thuật viên; chưa kết luận linh kiện nào hỏng.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "resolved"
+      },
+      "expert": {
+        "title": "Cần kiểm tra thêm bởi kỹ thuật viên",
+        "body": "Các bước trong phạm vi này chưa đủ giải quyết. Dừng thử lặp lại; mang model máy, thông báo và lịch sử đã ghi để được kiểm tra.",
+        "kind": "terminal",
+        "options": [],
+        "causes": [],
+        "status": "expert"
+      }
+    },
+    "version": 1
+  }
+}

@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Phiên #{{ item.pk }} · DoAn2{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'management72.css' %}">{% endblock %}
+{% block content %}
+<div class="m72">
+  <nav class="breadcrumbs" aria-label="Vị trí"><a href="{% url 'dashboard' %}">Phiên hỗ trợ</a><span>/</span><span>#{{ item.pk }}</span></nav>
+  <header class="page-heading split">
+    <div><h1 class="incident-title">{{ item.title }}</h1><p>{{ item.device }} · {{ item.created_at|date:'d/m/Y H:i' }}</p><span class="badge status-{{ item.status }}">{{ item.get_status_display }}</span></div>
+
+{% if not item.danger %}
+    <div class="m72-actions">
+        <a class="button"
+           href="{% url 'chat' item.pk %}">
+            Mở tra cứu / hội thoại
+        </a>
+
+        <a class="button secondary"
+           href="{% url 'guided' item.pk %}">
+            Bắt đầu / tiếp tục hướng dẫn
+        </a>
+    </div>
+{% endif %}
+
+  </header>
+  {% if item.danger %}<div class="notice error" role="alert"><div><strong>Đã dừng hướng dẫn tự xử lý</strong><p>{{ item.triage_reason|default:'Phiên có dấu hiệu nguy hiểm. Cần kỹ thuật viên kiểm tra an toàn trước khi tiếp tục.' }}</p></div></div>{% endif %}
+  <div class="m72-detail-grid">
+    <div>
+      <section class="panel">
+        <h2>Triệu chứng</h2><p class="pre">{{ item.description }}</p>
+        {% if item.image %}<details><summary>Xem ảnh sự cố</summary><img class="incident-image" src="{% url 'incident_image' item.pk %}" alt="Ảnh sự cố do bạn tải lên"><p class="muted">Ảnh tham khảo, chưa được phân tích tự động.</p></details>{% endif %}
+        <details><summary>GỢI Ý NHÓM LỖI: {% if item.danger %}Cần hỗ trợ chuyên môn{% elif item.category %}{{ item.category }}{% else %}Cần thêm thông tin{% endif %}</summary><p>{{ item.triage_reason }}</p></details>
+      </section>
+      <section class="panel" id="notes">
+        <h2>Nhật ký xử lý <small class="muted">({{ item.notes.count }})</small></h2>
+        <div class="timeline">{% for note in item.notes.all %}<article class="timeline-entry"><small>{{ note.created_at|date:'H:i · d/m/Y' }}</small><p class="pre">{{ note.content }}</p></article>{% empty %}<p class="muted">Chưa có ghi nhận.</p>{% endfor %}</div>
+        <form method="post">{% csrf_token %}<input type="hidden" name="action" value="note">{% include 'ui/fields.html' with form=note_form %}<button class="button secondary">Lưu ghi nhận</button></form>
+      </section>
+      {% if not item.danger %}<section class="panel"><details><summary>Tài liệu tham khảo</summary>{% for article in articles %}{% include 'support/article_snippet.html' %}{% empty %}<p>Chưa có bài đã duyệt cho nhóm này.</p>{% endfor %}</details></section>{% endif %}
+    </div>
+    <section class="panel m72-status">
+      <h2>Kết quả xử lý</h2>
+      {% if item.danger %}<p class="notice error">Phiên cần giữ trạng thái Cần kỹ thuật viên.</p>{% endif %}
+      <form method="post">{% csrf_token %}<input type="hidden" name="action" value="status">{% include 'ui/fields.html' with form=status_form %}<button class="button full">Cập nhật trạng thái</button></form>
+      <p class="help-text">Chọn theo kết quả thực tế, AI không tự xác nhận đã sửa xong.</p>
+    </section>
+  </div>
+</div>
+{% endblock %}

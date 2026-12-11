@@ -1,0 +1,32 @@
+{% extends 'base.html' %}{% load static %}{% block title %}Kho kiến thức · DoAn2{% endblock %}{% block extra_head %}<link rel="stylesheet" href="{% static 'diagnostics73.css' %}">{% endblock %}
+{% block content %}<div class="k73">
+<div class="page-heading split">
+<div>
+<h1>Kho kiến thức</h1>
+<p>Tìm hiểu biểu hiện và các bước kiểm tra ban đầu.</p>
+</div>
+</div>
+<section class="panel search-panel">
+<form method="get" class="filter-bar">
+<div class="search-field">
+<label for="q">Từ khóa</label>
+<input id="q" name="q" value="{{ q }}" placeholder="Ví dụ: màn hình đen, khởi động…">
+</div>
+<div>
+<label for="category">Nhóm lỗi</label>
+<select name="category" id="category">
+<option value="">Tất cả nhóm lỗi</option>{% for group in categories %}<option value="{{ group.pk }}" {% if category == group.pk|stringformat:'s' %}selected{% endif %}>{{ group.name }}</option>{% endfor %}</select>
+</div>
+<button class="button">{% include 'ui/icon.html' with name='search' %}Tìm kiếm</button>{% if q or category %}<a class="text-link" href="{% url 'knowledge' %}">Bỏ lọc</a>{% endif %}</form>
+</section>
+<div class="section-heading">
+<h2>Tài liệu tham khảo</h2>
+<span class="muted">{{ result_count }} bài phù hợp</span>
+</div>
+<div class="knowledge-grid">{% for article in articles %}{% include 'support/article_snippet.html' %}{% empty %}<section class="panel empty">
+<span class="empty-icon">{% include 'ui/icon.html' with name='search' %}</span>
+<h3>Chưa tìm thấy tài liệu phù hợp</h3>
+<p>Thử từ khóa ngắn hơn hoặc chọn nhóm lỗi khác. Một số nhóm chưa có bài đã duyệt.</p>
+<a class="button secondary" href="{% url 'knowledge' %}">Xem tất cả tài liệu</a>
+</section>{% endfor %}</div>{% include 'ui/pagination.html' with page=articles %}</div>
+{% endblock %}

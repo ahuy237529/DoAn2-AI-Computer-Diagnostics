@@ -1,0 +1,45 @@
+{% extends 'base.html' %}{% load static %}
+{% block title %}Lịch sử kiểm tra · DoAn2{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'diagnostics73.css' %}">{% endblock %}
+{% block content %}<section class="sd d73">
+<header class="sd-header">
+<div>
+<h1>Lịch sử kiểm tra</h1>
+<p>Thông số đã lưu của máy chạy Django.</p>
+</div>
+<a class="button" href="{% url 'system_diagnostics' %}">Kiểm tra mới</a>
+</header>
+<article class="sd-card">
+<div class="sd-table" tabindex="0" role="region" aria-label="Bảng lịch sử kiểm tra">
+<table>
+<thead>
+<tr>
+<th>Thời gian</th>
+<th>CPU</th>
+<th>RAM</th>
+<th>Ổ đĩa</th>
+<th>Pin</th>
+<th>Kết quả</th>
+<th>Chi tiết</th>
+</tr>
+</thead>
+<tbody>
+{% for record in page_obj %}<tr>
+<td>{{ record.created_at|date:'d/m/Y H:i:s' }}</td>
+<td>{{ record.snapshot.cpu.percent|floatformat:1 }}%</td>
+<td>{{ record.snapshot.ram.percent|floatformat:1 }}%</td>
+<td>{{ record.snapshot.disk.percent|floatformat:1 }}%</td>
+<td>{% if record.snapshot.battery %}{{ record.snapshot.battery.percent|floatformat:1 }}%{% else %}—{% endif %}</td>
+<td>{{ record.get_status_display }}</td>
+<td>
+<a href="{% url 'diagnostics_detail' record.pk %}">Xem #{{ record.pk }}</a>
+</td>
+</tr>{% empty %}<tr>
+<td colspan="7">Chưa có lịch sử kiểm tra.</td>
+</tr>{% endfor %}
+</tbody>
+</table>
+</div>
+<p>{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">Trang trước</a> · {% endif %}Trang {{ page_obj.number }}/{{ page_obj.paginator.num_pages }}{% if page_obj.has_next %} · <a href="?page={{ page_obj.next_page_number }}">Trang sau</a>{% endif %}</p>
+</article>
+</section>{% endblock %}

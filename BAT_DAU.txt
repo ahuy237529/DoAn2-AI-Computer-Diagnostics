@@ -1,0 +1,8 @@
+BẢN GIAO DIỆN VÀ RÀ SOÁT NGHIỆP VỤ 19/11/2026
+
+Bạn đang có dự án E:\DoAn2\DoAn2: mở README.md, mục Cập nhật dự án đang dùng.
+Giải nén bản mới vào thư mục riêng rồi dùng cap_nhat_du_an.py --target để cập nhật mã nguồn, giữ dữ liệu cũ.
+Không chạy lại install.py của các bước 4–7.
+
+Cài mới trên máy khác: xem README.md, mục Chạy mới trên máy khác.
+Không có tài khoản mặc định; tự đăng ký hoặc createsuperuser.

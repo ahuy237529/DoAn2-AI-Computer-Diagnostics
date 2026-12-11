@@ -1,0 +1,9 @@
+{
+  "files": {
+    "assistant_chat/provider.py": "0e1bde68ffa3cb5b98332d024cba7ac26ef2df10c3816625069719384b7432ca",
+    "assistant_chat/retrieval.py": "1cbe0fa103a2db62047ba41d36228784289f95754549572377be50fe4c4524ba",
+    "assistant_chat/test_optimization.py": "8663800e71b454547dda728dad9d622d0004c473694b344414600485f64b98f8",
+    "README.md": "626263a933961085b798b5725cc8450bbbd8a8ca6285ce420ce8555f2901326a",
+    "CHAY_DO_AN.ps1": "2a28869aad78e647857bd3542abe02b2fb31b973d49f52ee80cd5d8f58d321ad"
+  }
+}

@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Thiết bị của tôi · DoAn2{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'management72.css' %}">
+<script defer src="{% static 'management72.js' %}"></script>
+{% endblock %}
+{% block content %}
+<div class="m72">
+  <header class="page-heading split">
+    <div><h1>Thiết bị của tôi</h1><p>{{ devices|length }} thiết bị đã lưu</p></div>
+    <a class="button" href="#add-device" data-open-device>{% include 'ui/icon.html' with name='plus' %}Thêm thiết bị</a>
+  </header>
+  {% if next_incident %}<div class="notice">Thêm thiết bị để tiếp tục tạo phiên hỗ trợ.</div>{% endif %}
+  <details class="panel m72-add" id="add-device" {% if form.errors or next_incident or not devices %}open{% endif %}>
+    <summary>Thêm máy tính</summary>
+    <form method="post" class="m72-device-form">
+      {% csrf_token %}
+      {% if next_incident %}<input type="hidden" name="next" value="incident">{% endif %}
+      {% include 'ui/fields.html' %}
+      <button class="button">Lưu thiết bị</button>
+    </form>
+  </details>
+  {% if devices %}
+  <section class="m72-search" hidden data-device-search>
+    <label for="device-search">Tìm thiết bị</label>
+    <input id="device-search" type="search" placeholder="Tên, model hoặc hệ điều hành…" autocomplete="off">
+    <p class="muted" role="status" data-device-count></p>
+  </section>
+  {% endif %}
+  <div class="m72-device-grid">
+    {% for device in devices %}
+    <article class="panel m72-device" data-device-card>
+      <div class="m72-device-top">
+        <span class="tile-icon">{% include 'ui/icon.html' with name='monitor' %}</span>
+        <div data-device-text><h2>{{ device.name }}</h2><p>{{ device.model|default:'Chưa ghi hãng / model' }}</p><span class="badge neutral">{{ device.operating_system }}</span></div>
+      </div>
+      <div class="m72-actions">
+        <a class="button compact" href="{% url 'create_incident' %}?device={{ device.pk }}">Tạo phiên hỗ trợ</a>
+        <a class="button secondary compact" href="{% url 'device_edit' device.pk %}">Chỉnh sửa</a>
+      </div>
+    </article>
+    {% empty %}<section class="panel empty"><h2>Chưa có thiết bị</h2><p>Thêm máy tính bằng biểu mẫu phía trên.</p></section>{% endfor %}
+  </div>
+  <p class="panel" data-device-empty hidden>Không tìm thấy thiết bị phù hợp.</p>
+</div>
+{% endblock %}

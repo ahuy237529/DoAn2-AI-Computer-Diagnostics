@@ -1,0 +1,24 @@
+{% extends 'base.html' %}{% load static %}
+{% block title %}Chatbot AI · DoAn2{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'chat_workspace.css' %}"><script defer src="{% static 'chat_workspace.js' %}"></script>{% endblock %}
+{% block content %}
+<div class="cw-home">
+<header class="cw-heading"><div><p class="eyebrow">HYBRID AI · LOCAL</p><h1>Trợ lý AI máy tính</h1><p>Mô tả sự cố để bắt đầu.</p></div><a class="button" href="{% url 'chatbot_home' %}#quick-composer">+ Chat mới</a></header>
+{% if form %}
+<section class="panel"><h2>Cuộc trò chuyện mới</h2><p class="help-text">Mỗi cuộc trò chuyện gắn với một thiết bị và một phiên hỗ trợ.</p>
+{% if has_devices %}<form method="post" enctype="multipart/form-data">{% csrf_token %}{% include 'ui/fields.html' %}<div class="actions"><button class="button" type="submit">Bắt đầu hội thoại</button><a href="{% url 'chatbot_home' %}">Quay lại</a></div></form>{% else %}<p>Bạn cần thêm thiết bị trước khi bắt đầu.</p><a class="button" href="{% url 'devices' %}">Quản lý thiết bị</a>{% endif %}</section>
+{% else %}
+<section class="cw-welcome panel"><span class="cw-avatar">AI</span><h2>Hôm nay máy tính của bạn gặp vấn đề gì?</h2><p>Chọn một gợi ý hoặc nhập câu hỏi của bạn ngay bên dưới.</p>
+{% if has_devices %}
+<div class="cw-topics">{% for label, prompt in topics %}<button type="button" data-topic="{{ prompt }}">{{ label }}</button>{% endfor %}</div>
+<form id="quick-composer" class="cw-quick-form" method="post" action="{% url 'chatbot_home' %}">{% csrf_token %}
+{{ quick_form.non_field_errors }}
+<div class="field">{{ quick_form.device.label_tag }}{{ quick_form.device }}{{ quick_form.device.errors }}</div>
+<div class="field">{{ quick_form.message.label_tag }}{{ quick_form.message }}{{ quick_form.message.errors }}</div>
+<details class="cw-options" {% if quick_form.errors or quick_form.danger.value %}open{% endif %}><summary>Tùy chọn an toàn</summary><div class="cw-option-body"><label>{{ quick_form.danger }} {{ quick_form.danger.label }}</label>{{ quick_form.danger.errors }}</div></details>
+<div class="cw-send-row"><p id="quick-wait" class="help-text" role="status">Không gửi mật khẩu hoặc khóa khôi phục. Câu hỏi sẽ tạo một phiên hỗ trợ mới.</p><button type="submit" class="button" id="quick-send">Gửi câu hỏi ↑</button></div>
+</form>
+{% else %}<p>Bạn cần thêm thiết bị trước khi gửi câu hỏi.</p><a class="button" href="{% url 'devices' %}">Quản lý thiết bị</a>{% endif %}
+<a class="cw-advanced" href="{% url 'chatbot_new' %}">Tạo phiên nâng cao (tiêu đề, ảnh đính kèm)</a></section>
+<section class="panel"><h2>Lịch sử hội thoại</h2><div class="cw-session-list">{% for item in page %}<a href="{% url 'chat' item.pk %}"><span><strong>{{ item.title }}</strong><small>{{ item.device }} · {{ item.get_status_display }}</small></span><small>{{ item.created_at|date:'d/m/Y H:i' }} →</small></a>{% empty %}<p>Chưa có phiên hỗ trợ nào.</p>{% endfor %}</div><nav class="actions">{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">Trang trước</a>{% endif %}<span>Trang {{ page.number }}/{{ page.paginator.num_pages }}</span>{% if page.has_next %}<a href="?page={{ page.next_page_number }}">Trang sau</a>{% endif %}</nav></section>
+{% endif %}</div>{% endblock %}
