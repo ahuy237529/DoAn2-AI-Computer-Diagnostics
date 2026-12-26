@@ -64,3 +64,7 @@ Thumbs.db
 /data/symptoms_review_backup.csv
 /data/symptoms_review_before_ai.csv
 
+# Render deployment
+staticfiles/
+.env
+.env.*

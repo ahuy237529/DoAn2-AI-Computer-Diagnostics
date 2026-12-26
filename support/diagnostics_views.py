@@ -12,6 +12,9 @@ from .services.system_diagnostics import collect_snapshot, assess_snapshot
 from .services.diagnostics_ai import analyze_snapshot, ADVICE
 from assistant_chat.provider import BackendUnavailable, InvalidAnswer
 
+from django.conf import settings
+from django.shortcuts import render
+
 logger = logging.getLogger(__name__)
 
 
@@ -54,6 +57,11 @@ def snapshot_context(snapshot):
 @require_http_methods(["GET", "POST"])
 def system_diagnostics(request):
     # This is a local development feature, not remote client telemetry.
+    if getattr(settings, "DOAN2_ONLINE_DEMO", False):
+        return render(
+            request,
+            "support/diagnostics_online.html",
+        )
     if request.META.get("REMOTE_ADDR") not in ("127.0.0.1", "::1"):
         return HttpResponseForbidden("Chức năng chỉ dành cho máy chủ local.")
     context = {}
