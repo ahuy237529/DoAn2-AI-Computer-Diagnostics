@@ -6,6 +6,8 @@ export DJANGO_SETTINGS_MODULE=config.settings_render
 
 python manage.py migrate --noinput
 
+python manage.py seed_data
+
 exec gunicorn config.wsgi:application \
     --bind "0.0.0.0:$PORT" \
     --workers 1 \
