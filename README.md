@@ -148,8 +148,62 @@ Django sử dụng cơ sở dữ liệu kiểm thử riêng, không làm mất d
 
 - Học phần: Đồ án 2.
 - Đề tài: Xây dựng hệ thống hỗ trợ chẩn đoán và khắc phục lỗi máy tính tích hợp AI.
-- Sinh viên thực hiện: [Họ và tên].
-- Mã số sinh viên: [MSSV].
-- Giảng viên hướng dẫn: [Họ và tên].
+- Sinh viên thực hiện: Nguyễn Anh Huy.
+- Mã số sinh viên: 237529.
 - Video demo: [Đường dẫn video].
+## Trải nghiệm hệ thống trực tuyến
+
+Website được triển khai trên nền tảng Render, cho phép
+người dùng truy cập trực tiếp mà không cần cài đặt PyCharm.
+
+**Website Demo:**
+[Truy cập hệ thống AI Computer Diagnostics](https://doan2-ai-computer-diagnostics.onrender.com/)
+- Tài khoản demo: demo
+- Mật khẩu: Demo@123
+
+### Hướng dẫn trải nghiệm
+
+1. Truy cập đường link website Demo.
+2. Đăng ký hoặc đăng nhập vào hệ thống.
+3. Thêm thông tin thiết bị máy tính.
+4. Tạo phiên hỗ trợ và nhập triệu chứng lỗi.
+5. Xem kết quả phân loại và hướng dẫn khắc phục.
+6. Tra cứu kho kiến thức và sử dụng Chatbot hỗ trợ.
+
+### Công nghệ sử dụng
+
+- Python, Django, HTML, CSS, JavaScript.
+- Scikit-learn: phân loại lỗi máy tính.
+- TF-IDF: truy xuất tài liệu RAG.
+- Ollama Qwen2.5:7b: Chatbot AI cục bộ.
+- Psutil: thu thập thông số hệ thống.
+- SQLite: cơ sở dữ liệu Localhost.
+- PostgreSQL: cơ sở dữ liệu trực tuyến.
+- Render, Gunicorn, WhiteNoise: triển khai website.
+
+### Kết quả thực nghiệm Machine Learning
+
+| Chỉ số | Kết quả |
+| --- | ---: |
+| Accuracy | 90,74% |
+| Macro Precision | 91,85% |
+| Macro Recall | 89,35% |
+| Macro F1-score | 89,45% |
+
+### Các phiên bản mã nguồn
+
+| Nhánh | Nội dung |
+| --- | --- |
+| main | Phiên bản chính thức chạy Localhost |
+| deploy-demo | Phiên bản triển khai trên Render |
+
+### Lưu ý về phiên bản trực tuyến
+
+- Render miễn phí có thể mất thêm thời gian khởi động
+  khi website không được truy cập trong một khoảng thời gian.
+- Chatbot online sử dụng chế độ truy xuất kho kiến thức.
+- Để trải nghiệm đầy đủ mô hình Qwen2.5:7b và kiểm tra
+  phần cứng bằng Psutil, vui lòng sử dụng phiên bản Localhost.
+- Kết quả chẩn đoán mang tính chất hỗ trợ tham khảo.
+
 
